@@ -98,6 +98,35 @@ module.exports = {
       "Once the n terms are together, you're back to a two-step equation like the ones in the last two lessons."
     ]},
 
+    { title: "The Solving Order: Same Steps, Every Time", s: [
+      "Every equation in these lessons and on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+      "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
+      "",
+      "[walk] The Solving Order.",
+      "[step] Clear the parentheses by multiplying the number outside by every term inside. || 1.  Parentheses:  distribute",
+      "[step] Combine like terms on each side, letters with letters and plain numbers with plain numbers. || 2.  Combine like terms",
+      "[step] Get the letters onto one side by subtracting the smaller letter term from both sides. || 3.  Letters to one side",
+      "[step] Undo the adding or subtracting by doing the opposite to both sides. || 4.  Undo  +  or  -",
+      "[step] Undo the multiplying or dividing by doing the opposite to both sides. || 5.  Undo  ×  or  ÷",
+      "[step] Check by putting your answer back into the first equation. || 6.  Check",
+      "",
+      "When you work out a number, the rule is parentheses first, then multiplying and dividing, and adding and subtracting last.",
+      "Solving an equation runs that rule backward, because you're unwrapping the letter, and whatever got wrapped on last comes off first.",
+      "It's like socks and shoes: socks go on first and shoes go on second, but the shoes have to come off first.",
+      "That's why adding and subtracting get undone in step 4, before multiplying and dividing get undone in step 5.",
+      "",
+      "[walk] Watch every step in one problem: 2(x + 3) + x = x + 14.",
+      "[step] Step 1, parentheses: the 2 multiplies both the x and the 3. || 2x + 6 + x = x + 14",
+      "[step] Step 2, combine: 2x plus x is 3x on the left side. || 3x + 6 = x + 14",
+      "[step] Step 3, letters to one side: subtract x from both sides. || 2x + 6 = 14",
+      "[step] Step 4, undo the adding: subtract 6 from both sides. || 2x = 8",
+      "[step] Step 5, undo the multiplying: divide both sides by 2. || x = 4",
+      "[step] Check, doing the parentheses first: 4 plus 3 is 7, times 2 is 14, plus 4 is 18, and on the right 4 plus 14 is 18. || 2(4 + 3) + 4 = 18  and  4 + 14 = 18   ✓",
+      "",
+      "In this lesson step 3 is the new one, because the letters start out on both sides, and a few problems need step 1 first because they have parentheses.",
+      "After step 3 you are back to steps 4 and 5, the same two-step finish as before."
+    ]},
+
     { title: "A Picture With Tiles", s: [
       "The book starts with tiles again, where an x tile is the mystery number and a 1 tile is just one.",
       "",
@@ -114,9 +143,9 @@ module.exports = {
       "",
       "[walk] Solve 7n - 5 = 10n + 13.",
       "[step] Write the original equation. || 7n - 5 = 10n + 13      original equation",
-      "[step] Subtract 7n from each side, so the n terms are on one side. || 7n - 5 - 7n = 10n + 13 - 7n      subtract 7n from each side\n-5 = 3n + 13      simplify",
-      "[step] Subtract 13 from each side, because that undoes the adding. || -5 - 13 = 3n + 13 - 13      subtract 13 from each side\n-18 = 3n      simplify",
-      "[step] Divide each side by 3, so the solution is -6. || -18/3 = 3n/3      divide each side by 3\n-6 = n      simplify",
+      "[step] Step 3, letters to one side: subtract 7n from each side, so the n terms are on one side. || 7n - 5 - 7n = 10n + 13 - 7n      subtract 7n from each side\n-5 = 3n + 13      simplify",
+      "[step] Step 4, undo the adding: subtract 13 from each side. || -5 - 13 = 3n + 13 - 13      subtract 13 from each side\n-18 = 3n      simplify",
+      "[step] Step 5, undo the multiplying: divide each side by 3, so the solution is -6. || -18/3 = 3n/3      divide each side by 3\n-6 = n      simplify",
       "[step] Check by putting -6 in for n on both sides. || 7(-6) - 5 =? 10(-6) + 13\n-42 - 5 = -60 + 13\n-47 = -47      the solution checks",
       "",
       "[walk] Try one: solve 5x + 3 = 3x + 11.",
@@ -125,7 +154,7 @@ module.exports = {
     ]},
 
     { title: "Another Way", s: [
-      "The book points out that you could have subtracted 10n instead of 7n and you would get the same answer.",
+      "The book points out that you could have subtracted 10n instead of 7n in step 3 and you would get the same answer.",
       "That way the n terms end up on the left, and you get a negative number in front of the n, so it's a little harder to keep track of the signs.",
       "",
       "[walk] Solve 7n - 5 = 10n + 13 again, subtracting 10n first.",
@@ -188,9 +217,9 @@ module.exports = {
 
   words: [
     ["Variable on both sides", "An equation with the letter on the left and on the right, so you move the letter terms to one side first.", 1 /*kw:an n on the left and an n on the right*/],
-    ["No solution", "No number makes the equation true. You find out when the letter disappears and you are left with a false statement like 5 = 0.", 39 /*kw:no solution*/],
-    ["Every number is a solution", "Every number makes the equation true. You find out when the letter disappears and you are left with a true statement like 6x + 2 = 6x + 2.", 39 /*kw:every number is a solution*/],
-    ["True statement", "A statement that is correct, like 5 = 5.", 38 /*kw:5 = 5 is true*/],
+    ["No solution", "No number makes the equation true. You find out when the letter disappears and you are left with a false statement like 5 = 0.", 61 /*kw:no solution*/],
+    ["Every number is a solution", "Every number makes the equation true. You find out when the letter disappears and you are left with a true statement like 6x + 2 = 6x + 2.", 61 /*kw:every number is a solution*/],
+    ["True statement", "A statement that is correct, like 5 = 5.", 60 /*kw:5 = 5 is true*/],
   ],
 
   questions: [
@@ -200,37 +229,37 @@ module.exports = {
       choices: ["Subtract 3x from both sides", "Subtract 5x from the left side only", "Add 3x to both sides", "Subtract 3 from both sides"], right: 0 },
 
     { tag: "Use It", q: "Solve 7n - 4 = 3n + 12.",
-      find: [14], /*kw:Subtract 7n from each side*/
+      find: [36], /*kw:Subtract 7n from each side*/
       hint: "Subtract 3n, add 4, then divide by 4.",
       choices: ["4", "2", "-4", "16"], right: 0 },
 
     { tag: "Careful", q: "Solve 9 - 2y = y - 6.",
-      find: [14], /*kw:Subtract 7n from each side*/
+      find: [36], /*kw:Subtract 7n from each side*/
       hint: "Add 2y to both sides, so you get 9 = 3y - 6.",
       choices: ["5", "-5", "1", "15"], right: 0 },
 
     { tag: "Use It", q: "Solve 4(x + 1) = 2x + 10.",
-      find: [46], /*kw:Subtract 7n from each side*/
+      find: [68], /*kw:Subtract 7n from each side*/
       hint: "Distribute the 4 first, then subtract 2x from both sides.",
       choices: ["3", "7", "1.5", "-3"], right: 0 },
 
     { tag: "Careful", q: "Solve 3x + 7 = 3x - 2.",
-      find: [51], /*kw:7 = -2, which is false*/
+      find: [73], /*kw:7 = -2, which is false*/
       hint: "Subtract 3x from both sides and see what's left.",
       choices: ["No solution", "x = 0", "Every number is a solution", "x = 9"], right: 0 },
 
     { tag: "Careful", q: "Solve 2(x + 4) = 2x + 8.",
-      find: [58], /*kw:every number is a solution*/
+      find: [80], /*kw:every number is a solution*/
       hint: "Distribute the 2 and compare the two sides.",
       choices: ["Every number is a solution", "No solution", "x = 0", "x = 4"], right: 0 },
 
     { tag: "Careful", q: "Solve -6w + 5 = 2w - 11.",
-      find: [14], /*kw:Subtract 7n from each side*/
+      find: [36], /*kw:Subtract 7n from each side*/
       hint: "Add 6w to both sides, then add 11, then divide by 8.",
       choices: ["2", "-2", "0.5", "16"], right: 0 },
 
     { tag: "Use It", q: "Plan A costs $10 plus $2 a ride, and Plan B costs $4 plus $3 a ride. After how many rides do they cost the same?",
-      find: [35], /*kw:so they cost the same after 6 rides*/
+      find: [57], /*kw:so they cost the same after 6 rides*/
       hint: "Write 10 + 2r = 4 + 3r and solve for r.",
       choices: ["6 rides", "14 rides", "1.2 rides", "3 rides"], right: 0 }
   ],

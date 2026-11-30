@@ -98,13 +98,36 @@ module.exports = {
     { title: "Two Things Stuck to the Letter", s: [
       "Now look at 3x + 7 = -5, where two things were done to x: it was multiplied by 3, and then 7 was added.",
       "That makes it a two-step equation, and you'll need two inverse operations to get the x all alone.",
+      "There's one order for undoing them that never changes, and you'll use it on every equation from here on."
+    ]},
+
+    { title: "The Solving Order: Same Steps, Every Time", s: [
+      "Every equation in these lessons and on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+      "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
       "",
-      "Think about your socks and your shoes.",
-      "You put on your socks first and your shoes second, so when you take them off, the shoes come off first and the socks come off last.",
-      "Solving works the same way, because you undo the last thing that was done first.",
+      "[walk] The Solving Order.",
+      "[step] Clear the parentheses by multiplying the number outside by every term inside. || 1.  Parentheses:  distribute",
+      "[step] Combine like terms on each side, letters with letters and plain numbers with plain numbers. || 2.  Combine like terms",
+      "[step] Get the letters onto one side by subtracting the smaller letter term from both sides. || 3.  Letters to one side",
+      "[step] Undo the adding or subtracting by doing the opposite to both sides. || 4.  Undo  +  or  -",
+      "[step] Undo the multiplying or dividing by doing the opposite to both sides. || 5.  Undo  ×  or  ÷",
+      "[step] Check by putting your answer back into the first equation. || 6.  Check",
       "",
-      "So here is the order you will use every time: first undo the adding or subtracting, and after that undo the multiplying or dividing.",
-      "The multiplying is stuck right to the x and the adding is the last thing that happened, so the adding comes off first."
+      "When you work out a number, the rule is parentheses first, then multiplying and dividing, and adding and subtracting last.",
+      "Solving an equation runs that rule backward, because you're unwrapping the letter, and whatever got wrapped on last comes off first.",
+      "It's like socks and shoes: socks go on first and shoes go on second, but the shoes have to come off first.",
+      "That's why adding and subtracting get undone in step 4, before multiplying and dividing get undone in step 5.",
+      "",
+      "[walk] Watch every step in one problem: 2(x + 3) + x = x + 14.",
+      "[step] Step 1, parentheses: the 2 multiplies both the x and the 3. || 2x + 6 + x = x + 14",
+      "[step] Step 2, combine: 2x plus x is 3x on the left side. || 3x + 6 = x + 14",
+      "[step] Step 3, letters to one side: subtract x from both sides. || 2x + 6 = 14",
+      "[step] Step 4, undo the adding: subtract 6 from both sides. || 2x = 8",
+      "[step] Step 5, undo the multiplying: divide both sides by 2. || x = 4",
+      "[step] Check, doing the parentheses first: 4 plus 3 is 7, times 2 is 14, plus 4 is 18, and on the right 4 plus 14 is 18. || 2(4 + 3) + 4 = 18  and  4 + 14 = 18   ✓",
+      "",
+      "In this lesson there are no parentheses, no like terms and no letters on both sides, so steps 1, 2 and 3 have nothing to do, and every problem starts at step 4.",
+      "Step 4 takes off the adding or subtracting, and then step 5 takes off the multiplying or dividing."
     ]},
 
     { title: "A Picture With Tiles", s: [
@@ -122,11 +145,11 @@ module.exports = {
       "",
       "[walk] Solve 3x + 7 = -5 and check the solution.",
       "[step] Write the original equation. || 3x + 7 = -5      original equation",
-      "[step] Subtract 7 from each side, because that undoes the adding. || 3x + 7 - 7 = -5 - 7      subtract 7 from each side",
+      "[step] Step 4, undo the adding: subtract 7 from each side. || 3x + 7 - 7 = -5 - 7      subtract 7 from each side",
       "[step] Simplify, remembering that -5 minus 7 is -12. || 3x = -12      simplify",
-      "[step] Divide each side by 3, because that undoes the multiplying. || 3x/3 = -12/3      divide each side by 3",
+      "[step] Step 5, undo the multiplying: divide each side by 3. || 3x/3 = -12/3      divide each side by 3",
       "[step] Simplify, so the solution is -4. || x = -4      simplify",
-      "[step] Check by putting -4 in for x. || Check: 3x + 7 = -5      original equation\n3(-4) + 7 =? -5      substitute -4 for x\n-12 + 7 = -5      the solution checks",
+      "[step] Step 6, check by putting -4 in for x. || Check: 3x + 7 = -5      original equation\n3(-4) + 7 =? -5      substitute -4 for x\n-12 + 7 = -5      the solution checks",
       "",
       "[walk] Try one: solve 4x + 3 = -9.",
       "[step] Subtract 3 from each side. || 4x + 3 = -9\n4x + 3 - 3 = -9 - 3      subtract 3 from each side\n4x = -12      simplify",
@@ -188,48 +211,48 @@ module.exports = {
   words: [
     ["Two-step equation", "An equation where two things were done to the letter, so it takes two inverse operations to solve.", 4 /*kw:That makes it a two-step equation*/],
     ["Inverse operations", "Moves that undo each other: adding and subtracting, multiplying and dividing.", 2 /*kw:inverse operation*/],
-    ["Verbal model", "A sentence in words that shows how the numbers in a problem fit together, before you write the equation.", 53 /*kw:verbal model*/],
-    ["Solution", "The number that makes the equation true when you put it in for the letter.", 22 /*kw:the solution is -4*/],
+    ["Verbal model", "A sentence in words that shows how the numbers in a problem fit together, before you write the equation.", 71 /*kw:verbal model*/],
+    ["Solution", "The number that makes the equation true when you put it in for the letter.", 40 /*kw:the solution is -4*/],
   ],
 
   questions: [
     { tag: "Name It", q: "In 5x + 2 = 17, what do you do first?",
-      find: [8], /*kw:First undo the adding or subtracting*/
+      find: [12], /*kw:First undo the adding or subtracting*/
       hint: "Undo the adding or subtracting before the multiplying.",
       choices: ["Subtract 2 from both sides", "Divide both sides by 5", "Add 2 to both sides", "Subtract 5 from both sides"], right: 0 },
 
     { tag: "Use It", q: "Solve 2x + 5 = 17.",
-      find: [19], /*kw:First undo the adding or subtracting*/
+      find: [37], /*kw:First undo the adding or subtracting*/
       hint: "Subtract 5, then divide by 2.",
       choices: ["6", "11", "5", "22"], right: 0 },
 
     { tag: "Use It", q: "Solve 4y - 3 = 21.",
-      find: [31], /*kw:First undo the adding or subtracting*/
+      find: [49], /*kw:First undo the adding or subtracting*/
       hint: "Add 3 to both sides, then divide by 4.",
       choices: ["6", "4.5", "18", "-6"], right: 0 },
 
     { tag: "Use It", q: "Solve x/3 + 4 = 9.",
-      find: [33], /*kw:First undo the adding or subtracting*/
+      find: [51], /*kw:First undo the adding or subtracting*/
       hint: "Subtract 4, then multiply both sides by 3.",
       choices: ["15", "5/3", "39", "-15"], right: 0 },
 
     { tag: "Careful", q: "Solve 12 - 3n = -9.",
-      find: [46], /*kw:First undo the adding or subtracting*/
+      find: [64], /*kw:First undo the adding or subtracting*/
       hint: "Subtract 12 first, then divide by -3, and a negative over a negative is positive.",
       choices: ["7", "-7", "1", "-1"], right: 0 },
 
     { tag: "Careful", q: "Solve 5 + 2k = -7.",
-      find: [8], /*kw:First undo the adding or subtracting*/
+      find: [12], /*kw:First undo the adding or subtracting*/
       hint: "Subtract 5, then divide by 2. Watch the signs.",
       choices: ["-6", "6", "-1", "-12"], right: 0 },
 
     { tag: "Use It", q: "A gym charges $20 to join plus $15 a month. You paid $155 in all. Which equation matches, and how many months was it?",
-      find: [54], /*kw:First undo the adding or subtracting*/
+      find: [72], /*kw:First undo the adding or subtracting*/
       hint: "Total = sign-up fee + months times the monthly price. Subtract 20, then divide by 15.",
       choices: ["20 + 15m = 155, so m = 9", "20 + 15m = 155, so m = 11.7", "15 + 20m = 155, so m = 7", "20m + 15 = 155, so m = 7"], right: 0 },
 
     { tag: "Careful", q: "A student solved -2m + 9 = 1 and wrote m = -4. What went wrong?",
-      find: [41], /*kw:First undo the adding or subtracting*/
+      find: [59], /*kw:First undo the adding or subtracting*/
       hint: "After subtracting 9 you have -2m = -8. Divide by -2.",
       choices: [
         "Dividing -8 by -2 gives positive 4, so m = 4.",

@@ -77,7 +77,7 @@ module.exports = {
     ]},
 
     { title: "The Solving Order: Same Steps, Every Time", s: [
-      "Every equation on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+      "Every equation in these lessons and on these sheets gets solved with the same steps, in the same order, and that order never changes.",
       "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
       "",
       "[walk] The Solving Order.",

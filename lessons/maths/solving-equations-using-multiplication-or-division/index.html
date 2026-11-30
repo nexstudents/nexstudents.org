@@ -512,6 +512,34 @@ var PARTS = [
     "[step] There are three x tiles, so split each side into three equal groups. || (x)  =  (1 1 1 1)",
     "[step] One group has one x and four small tiles, so x is 4. || 3x ÷ 3 = 12 ÷ 3\nx = 4"
   ] },
+  { title: "The Solving Order: Same Steps, Every Time", s: [
+    "Every equation in these lessons and on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+    "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
+    "",
+    "[walk] The Solving Order.",
+    "[step] Clear the parentheses by multiplying the number outside by every term inside. || 1.  Parentheses:  distribute",
+    "[step] Combine like terms on each side, letters with letters and plain numbers with plain numbers. || 2.  Combine like terms",
+    "[step] Get the letters onto one side by subtracting the smaller letter term from both sides. || 3.  Letters to one side",
+    "[step] Undo the adding or subtracting by doing the opposite to both sides. || 4.  Undo  +  or  -",
+    "[step] Undo the multiplying or dividing by doing the opposite to both sides. || 5.  Undo  ×  or  ÷",
+    "[step] Check by putting your answer back into the first equation. || 6.  Check",
+    "",
+    "When you work out a number, the rule is parentheses first, then multiplying and dividing, and adding and subtracting last.",
+    "Solving an equation runs that rule backward, because you're unwrapping the letter, and whatever got wrapped on last comes off first.",
+    "It's like socks and shoes: socks go on first and shoes go on second, but the shoes have to come off first.",
+    "That's why adding and subtracting get undone in step 4, before multiplying and dividing get undone in step 5.",
+    "",
+    "[walk] Watch every step in one problem: 2(x + 3) + x = x + 14.",
+    "[step] Step 1, parentheses: the 2 multiplies both the x and the 3. || 2x + 6 + x = x + 14",
+    "[step] Step 2, combine: 2x plus x is 3x on the left side. || 3x + 6 = x + 14",
+    "[step] Step 3, letters to one side: subtract x from both sides. || 2x + 6 = 14",
+    "[step] Step 4, undo the adding: subtract 6 from both sides. || 2x = 8",
+    "[step] Step 5, undo the multiplying: divide both sides by 2. || x = 4",
+    "[step] Check, doing the parentheses first: 4 plus 3 is 7, times 2 is 14, plus 4 is 18, and on the right 4 plus 14 is 18. || 2(4 + 3) + 4 = 18  and  4 + 14 = 18   ✓",
+    "",
+    "In this lesson only one thing is stuck to the letter, so steps 1 to 4 have nothing to do, and every problem is step 5 and then the check.",
+    "The lessons after this one add the other steps, and the order you just saw never changes."
+  ] },
   { title: "Dividing to Solve", s: [
     "Multiplying and dividing are inverse operations, which means they undo each other, so a multiplication equation is solved by dividing.",
     "You divide each side by the number multiplying the letter, which is that letter's coefficient, and the letter ends up alone.",
@@ -580,17 +608,17 @@ var PARTS = [
 ];
 
 var WORDS = [
-  ["Division property of equality", "Dividing each side of an equation by the same nonzero number gives an equivalent equation.", [11]],
-  ["Multiplication property of equality", "Multiplying each side of an equation by the same nonzero number gives an equivalent equation.", [26]],
-  ["Coefficient", "The number multiplying a letter. In -5x the coefficient is -5, and you divide by it to solve.", [8]],
-  ["Rate", "How fast something goes, its speed. In d = rt, r is the rate.", [38]]
+  ["Division property of equality", "Dividing each side of an equation by the same nonzero number gives an equivalent equation.", [33]],
+  ["Multiplication property of equality", "Multiplying each side of an equation by the same nonzero number gives an equivalent equation.", [48]],
+  ["Coefficient", "The number multiplying a letter. In -5x the coefficient is -5, and you divide by it to solve.", [30]],
+  ["Rate", "How fast something goes, its speed. In d = rt, r is the rate.", [60]]
 ];
 
 var QUESTIONS = [
   {
     day: 1,
     q: "What do you do to both sides of 7x = 63?",
-    find: [8],
+    find: [30],
     hint: "Undo the multiplying by 7.",
     choices: [
     "Divide by 63",
@@ -603,7 +631,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "What do you do to both sides of a/4 = 10?",
-    find: [24],
+    find: [46],
     hint: "Undo the dividing by 4.",
     choices: [
     "Multiply by 4",
@@ -616,7 +644,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "Solve -4x = 36.",
-    find: [14],
+    find: [36],
     hint: "A positive divided by a negative is negative.",
     choices: [
     "40",
@@ -629,7 +657,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "Solve 12 = p/3.",
-    find: [31],
+    find: [53],
     hint: "Multiply both sides by 3.",
     choices: [
     "15",
@@ -642,7 +670,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "Solve -48 = -8b.",
-    find: [22],
+    find: [44],
     hint: "Divide both sides by -8, and a negative over a negative is positive.",
     choices: [
     "384",
@@ -655,7 +683,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "Solve w/-5 = 7.",
-    find: [36],
+    find: [58],
     hint: "Multiply both sides by -5.",
     choices: [
     "35",
@@ -668,7 +696,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "A plane flies 840 miles at 120 miles per hour. Which equation and answer give the time, t?",
-    find: [39],
+    find: [61],
     hint: "Use d = rt, then divide both sides by the speed.",
     choices: [
     "840 = 120t, so t = 720 hours",
@@ -681,7 +709,7 @@ var QUESTIONS = [
   {
     day: 1,
     q: "A student solved -5x = 35 and got x = 7. What went wrong?",
-    find: [14],
+    find: [36],
     hint: "Check it: -5 times 7 is not 35.",
     choices: [
     "A positive 35 divided by -5 is negative, so x = -7.",

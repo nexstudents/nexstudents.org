@@ -110,6 +110,35 @@ module.exports = {
       "[step] One group has one x and four small tiles, so x is 4. || 3x ÷ 3 = 12 ÷ 3\nx = 4"
     ]},
 
+    { title: "The Solving Order: Same Steps, Every Time", s: [
+      "Every equation in these lessons and on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+      "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
+      "",
+      "[walk] The Solving Order.",
+      "[step] Clear the parentheses by multiplying the number outside by every term inside. || 1.  Parentheses:  distribute",
+      "[step] Combine like terms on each side, letters with letters and plain numbers with plain numbers. || 2.  Combine like terms",
+      "[step] Get the letters onto one side by subtracting the smaller letter term from both sides. || 3.  Letters to one side",
+      "[step] Undo the adding or subtracting by doing the opposite to both sides. || 4.  Undo  +  or  -",
+      "[step] Undo the multiplying or dividing by doing the opposite to both sides. || 5.  Undo  ×  or  ÷",
+      "[step] Check by putting your answer back into the first equation. || 6.  Check",
+      "",
+      "When you work out a number, the rule is parentheses first, then multiplying and dividing, and adding and subtracting last.",
+      "Solving an equation runs that rule backward, because you're unwrapping the letter, and whatever got wrapped on last comes off first.",
+      "It's like socks and shoes: socks go on first and shoes go on second, but the shoes have to come off first.",
+      "That's why adding and subtracting get undone in step 4, before multiplying and dividing get undone in step 5.",
+      "",
+      "[walk] Watch every step in one problem: 2(x + 3) + x = x + 14.",
+      "[step] Step 1, parentheses: the 2 multiplies both the x and the 3. || 2x + 6 + x = x + 14",
+      "[step] Step 2, combine: 2x plus x is 3x on the left side. || 3x + 6 = x + 14",
+      "[step] Step 3, letters to one side: subtract x from both sides. || 2x + 6 = 14",
+      "[step] Step 4, undo the adding: subtract 6 from both sides. || 2x = 8",
+      "[step] Step 5, undo the multiplying: divide both sides by 2. || x = 4",
+      "[step] Check, doing the parentheses first: 4 plus 3 is 7, times 2 is 14, plus 4 is 18, and on the right 4 plus 14 is 18. || 2(4 + 3) + 4 = 18  and  4 + 14 = 18   ✓",
+      "",
+      "In this lesson only one thing is stuck to the letter, so steps 1 to 4 have nothing to do, and every problem is step 5 and then the check.",
+      "The lessons after this one add the other steps, and the order you just saw never changes."
+    ]},
+
     { title: "Dividing to Solve", s: [
       "Multiplying and dividing are inverse operations, which means they undo each other, so a multiplication equation is solved by dividing.",
       "You divide each side by the number multiplying the letter, which is that letter's coefficient, and the letter ends up alone.",
@@ -176,50 +205,50 @@ module.exports = {
   ],
 
   words: [
-    ["Division property of equality", "Dividing each side of an equation by the same nonzero number gives an equivalent equation.", 11 /*kw:Dividing each side by the same number*/],
-    ["Multiplication property of equality", "Multiplying each side of an equation by the same nonzero number gives an equivalent equation.", 26 /*kw:Multiplying each side by the same number*/],
-    ["Coefficient", "The number multiplying a letter. In -5x the coefficient is -5, and you divide by it to solve.", 8 /*kw:which is that letter's coefficient*/],
-    ["Rate", "How fast something goes, its speed. In d = rt, r is the rate.", 38 /*kw:Rate is just another word*/],
+    ["Division property of equality", "Dividing each side of an equation by the same nonzero number gives an equivalent equation.", 33 /*kw:Dividing each side by the same number*/],
+    ["Multiplication property of equality", "Multiplying each side of an equation by the same nonzero number gives an equivalent equation.", 48 /*kw:Multiplying each side by the same number*/],
+    ["Coefficient", "The number multiplying a letter. In -5x the coefficient is -5, and you divide by it to solve.", 30 /*kw:which is that letter's coefficient*/],
+    ["Rate", "How fast something goes, its speed. In d = rt, r is the rate.", 60 /*kw:Rate is just another word*/],
   ],
 
   questions: [
     { tag: "Name It", q: "What do you do to both sides of 7x = 63?",
-      find: [8], /*kw:You divide each side by the number multiplying*/
+      find: [30], /*kw:You divide each side by the number multiplying*/
       hint: "Undo the multiplying by 7.",
       choices: ["Divide by 7", "Multiply by 7", "Subtract 7", "Divide by 63"], right: 0 },
 
     { tag: "Name It", q: "What do you do to both sides of a/4 = 10?",
-      find: [24], /*kw:You multiply each side by the number the letter is divided by*/
+      find: [46], /*kw:You multiply each side by the number the letter is divided by*/
       hint: "Undo the dividing by 4.",
       choices: ["Multiply by 4", "Divide by 4", "Divide by 10", "Subtract 4"], right: 0 },
 
     { tag: "Careful", q: "Solve -4x = 36.",
-      find: [14], /*kw:Watch the sign*/
+      find: [36], /*kw:Watch the sign*/
       hint: "A positive divided by a negative is negative.",
       choices: ["-9", "9", "-32", "40"], right: 0 },
 
     { tag: "Use It", q: "Solve 12 = p/3.",
-      find: [31], /*kw:Multiply each side by 8*/
+      find: [53], /*kw:Multiply each side by 8*/
       hint: "Multiply both sides by 3.",
       choices: ["36", "4", "-36", "15"], right: 0 },
 
     { tag: "Careful", q: "Solve -48 = -8b.",
-      find: [22], /*kw:a negative divided by a negative is positive*/
+      find: [44], /*kw:a negative divided by a negative is positive*/
       hint: "Divide both sides by -8, and a negative over a negative is positive.",
       choices: ["6", "-6", "384", "-40"], right: 0 },
 
     { tag: "Careful", q: "Solve w/-5 = 7.",
-      find: [36], /*kw:Multiply each side by 9*/
+      find: [58], /*kw:Multiply each side by 9*/
       hint: "Multiply both sides by -5.",
       choices: ["-35", "35", "-2", "12"], right: 0 },
 
     { tag: "Use It", q: "A plane flies 840 miles at 120 miles per hour. Which equation and answer give the time, t?",
-      find: [39], /*kw:Put in the distance and the speed*/
+      find: [61], /*kw:Put in the distance and the speed*/
       hint: "Use d = rt, then divide both sides by the speed.",
       choices: ["840 = 120t, so t = 7 hours", "840 = 120t, so t = 100,800 hours", "840 = 120t, so t = 0.14 hour", "840 = 120t, so t = 720 hours"], right: 0 },
 
     { tag: "Careful", q: "A student solved -5x = 35 and got x = 7. What went wrong?",
-      find: [14], /*kw:Watch the sign*/
+      find: [36], /*kw:Watch the sign*/
       hint: "Check it: -5 times 7 is not 35.",
       choices: [
         "A positive 35 divided by -5 is negative, so x = -7.",
