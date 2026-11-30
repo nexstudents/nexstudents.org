@@ -1243,6 +1243,7 @@ sheet({
 sheet({
   subject: "Science", slug: "fungi-and-what-they-break-down-homework", lesson: "science/fungi-and-what-they-break-down",
   includedWith: "science/fungi-and-what-they-break-down",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "Fungi, and What They Break Down: Homework",
   dek: "Read the story of a fuzzy slice of bread, then show how fungi eat, grow and spread, and why the world needs them.",
   blurb: "A one-page story of mold on a slice of bread, then multiple choice, true or false, key words and written answers. Answer key included.",
@@ -1295,6 +1296,7 @@ sheet({
 sheet({
   subject: "Science", slug: "why-we-could-not-live-without-fungi-homework", lesson: "science/why-we-could-not-live-without-fungi",
   includedWith: "science/why-we-could-not-live-without-fungi",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "Why We Could Not Live Without Fungi: Homework",
   dek: "Read the story of a boy and his grandfather, then show how medicines made from fungi fight bacteria and help transplants.",
   blurb: "A one-page story about medicines that come from fungi, then multiple choice, true or false, key words and written answers. Answer key included.",
@@ -1347,6 +1349,7 @@ sheet({
 sheet({
   subject: "History", slug: "towns-guilds-and-the-roads-between-them-homework", lesson: "history/towns-guilds-and-the-roads-between-them",
   includedWith: "history/towns-guilds-and-the-roads-between-them",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "Towns, Guilds, and the Roads Between Them: Homework",
   dek: "Read the story of a baker's apprentice, then show how towns grew, how guilds trained workers and how goods moved on the roads.",
   blurb: "A one-page story of a boy in a medieval town, then multiple choice, true or false, key words, a sort of the guild ladder and written answers. Answer key included.",
@@ -1405,6 +1408,7 @@ sheet({
 sheet({
   subject: "History", slug: "the-vikings-and-the-kingdoms-they-made-homework", lesson: "history/the-vikings-and-the-kingdoms-they-made",
   includedWith: "history/the-vikings-and-the-kingdoms-they-made",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "The Vikings, and the Kingdoms They Made: Homework",
   dek: "Read the story of a boy who watched the Vikings come, then show who they were, why they came and the kingdoms they left behind.",
   blurb: "A one-page story of the Vikings, then multiple choice, true or false, key words, a timeline sort and written answers. Answer key included.",
@@ -1464,6 +1468,7 @@ sheet({
 sheet({
   subject: "History", slug: "the-norman-conquest-homework", lesson: "history/the-norman-conquest",
   includedWith: "history/the-norman-conquest",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "The Norman Conquest: Homework",
   dek: "Read the story of the year 1066, then show who claimed the crown, how William won and what changed in England.",
   blurb: "A one-page story of the Norman Conquest, then multiple choice, true or false, key words, a sort of the three claimants and written answers. Answer key included.",
@@ -1522,6 +1527,7 @@ sheet({
 sheet({
   subject: "English", slug: "third-person-limited-point-of-view-homework", lesson: "english/third-person-limited-point-of-view",
   includedWith: "english/third-person-limited-point-of-view",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "Third-Person Limited Point of View: Homework",
   dek: "Read the story of a boy trying out a flashlight idea, then show whose mind the narrator enters and what the reader can't know.",
   blurb: "A one-page story about third-person limited, then multiple choice, true or false, key words, an inside-or-outside sort and written answers. Answer key included.",
@@ -1581,6 +1587,7 @@ sheet({
 sheet({
   subject: "English", slug: "tone-homework", lesson: "english/tone",
   includedWith: "english/tone",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "Tone: Homework",
   dek: "Read the story of a boy who hears the same words two ways, then find the clue words that show a writer's attitude.",
   blurb: "A one-page story about tone, then multiple choice, true or false, key words, a clue-word sort and written answers. Answer key included.",
@@ -1640,6 +1647,7 @@ sheet({
 sheet({
   subject: "English", slug: "first-person-narrator-and-history-homework", lesson: "english/first-person-narrator-and-history",
   includedWith: "english/first-person-narrator-and-history",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   title: "First-Person Narrator and History: Homework",
   dek: "Read the story of a boy at a river ferry, then use evidence from what a narrator sees to reach a conclusion about a stranger.",
   blurb: "A one-page story told by a first-person narrator, then multiple choice, true or false, key words, an evidence sort and written answers. Answer key included.",

@@ -2307,6 +2307,7 @@ sheet({
 sheet({
   slug: "solving-equations-using-multiplication-or-division-homework", lesson: "maths/solving-equations-using-multiplication-or-division",
   includedWith: "maths/solving-equations-using-multiplication-or-division",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   online: true,
   title: "Solving Equations Using Multiplication or Division: Homework",
   dek: "Undo the multiplying by dividing, undo the dividing by multiplying, and check every answer.",
@@ -2375,6 +2376,7 @@ sheet({
 sheet({
   slug: "solving-two-step-equations-homework", lesson: "maths/solving-two-step-equations",
   includedWith: "maths/solving-two-step-equations",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   online: true,
   title: "Solving Two-Step Equations: Homework",
   dek: "Undo the adding or subtracting first, then the multiplying or dividing, like taking off shoes before socks.",
@@ -2444,6 +2446,7 @@ sheet({
 sheet({
   slug: "solving-equations-with-like-terms-and-parentheses-homework", lesson: "maths/solving-equations-with-like-terms-and-parentheses",
   includedWith: "maths/solving-equations-with-like-terms-and-parentheses",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   online: true,
   title: "Solving Equations with Like Terms and Parentheses: Homework",
   dek: "Clean up first: distribute, combine like terms, then solve the two-step equation that's left.",
@@ -2512,6 +2515,7 @@ sheet({
 sheet({
   slug: "solving-equations-with-variables-on-both-sides-homework", lesson: "maths/solving-equations-with-variables-on-both-sides",
   includedWith: "maths/solving-equations-with-variables-on-both-sides",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
   online: true,
   title: "Solving Equations with Variables on Both Sides: Homework",
   dek: "Get all the letters on one side and all the plain numbers on the other, and spot the equations with no solution.",

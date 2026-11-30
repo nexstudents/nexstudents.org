@@ -1469,8 +1469,13 @@ for (const s of SHEETS) {
      no hash links for a base to break (checked the day this went in).
      ⚠️ The print page stays open to anyone with the link - it is free - so a
      lesson can still link straight to it. make-pdf.js and make-cover.js step
-     out of print/ on their own when handed a print page. */
-  if (!isPaid(s)) {
+     out of print/ on their own when handed a print page.
+     💲 A GATED SHEET CAN BE PRICED (Paul, 2026-11-30: $2 on its own, "I just still want
+     Kolten to still have access for free"). Its print/ page is the owners-only gate,
+     never the sheet, so a price does not publish anything: owners (grade:7, its lesson,
+     or sheet:<slug> from a purchase) open it; a guest buyer gets R2 paid/<slug>.pdf. */
+  if (s.gated && isPaid(s) && !s.buy) { console.error("FAIL: " + s.slug + " is gated and priced but buy is not true"); process.exit(1); }
+  if (!isPaid(s) || s.gated) {
     const printDir = path.join(dir, "print");
     fs.mkdirSync(printDir, { recursive: true });
     const base = `<base href="/worksheets/${subjSlug(s.subject)}/${s.slug}/">`;
