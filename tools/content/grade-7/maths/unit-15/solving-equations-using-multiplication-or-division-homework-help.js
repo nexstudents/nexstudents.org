@@ -116,7 +116,7 @@ module.exports = {
     { title: "Part C: Flights", s: [
       "In Part C a word problem gives you a rule for how far something goes.",
       "The rule is distance equals rate times time, and the rate is how fast it goes.",
-      "Write the equation first, put in the two numbers you know, and then it is a Part A problem.",
+      "Write the equation first, put in the two numbers you know, and then it's a Part A problem.",
       "",
       "[walk] Ty rides his bike 36 miles at 12 miles per hour, so how many hours does the ride take?",
       "[step] Write the rule, and put in what you know. || d = rt, so 36 = 12t",
@@ -136,7 +136,7 @@ module.exports = {
     ]},
 
     { title: "Part D: Check It", s: [
-      "In Part D someone hands you an answer, and your job is to find out if it is right.",
+      "In Part D someone hands you an answer, and your job is to find out if it's right.",
       "Put the number in for the letter, do the math, and see if both sides match.",
       "Then write yes or no, and show your check.",
       "",

@@ -105,8 +105,8 @@ module.exports = {
       "[walk] Who held on in England and pushed the Vikings back?",
       "[step] Read the question and spot the key words, which are held on and pushed the Vikings back. || Question: Who held on in England and pushed the Vikings back?",
       "[step] Find the sentence in the story that has those words. || Paragraph:  Alfred, king of Wessex, held on in England and pushed the Vikings back.",
-      "[step] Read each choice, and cross out any one that the story does not say. || a. Rollo   (crossed out)\nb. Cnut   (crossed out)\nc. Alfred\nd. Erik the Red   (crossed out)",
-      "[step] One choice is left, and the story backs it up, so it is the answer. || Answer:  c",
+      "[step] Read each choice, and cross out any one that the story doesn't say. || a. Rollo   (crossed out)\nb. Cnut   (crossed out)\nc. Alfred\nd. Erik the Red   (crossed out)",
+      "[step] One choice is left, and the story backs it up, so that's your answer. || Answer:  c",
       "",
       "[walk] Try one: which two lands did Muslim raiders hit?",
       "[step] The second sentence of the story is about the Muslim raiders. || Paragraph:  Muslim raiders hit Italy and France...",
@@ -129,8 +129,8 @@ module.exports = {
       "",
       "[walk] Is it true that Europe was calm and peaceful in the middle of the 800s?",
       "[step] Find the sentence about Europe in the middle of the 800s. || Paragraph:  Ravi read that Europe in the middle of the 800s was in nearly constant conflict.",
-      "[step] The story says constant conflict, and the statement says calm and peaceful, so they do not match. || Statement  ≠  Story",
-      "[step] They do not match, so the answer is false, and the story tells you what is really true. || Answer:  False.  Europe was in nearly constant conflict."
+      "[step] The story says constant conflict, and the statement says calm and peaceful, so they don't match. || Statement  ≠  Story",
+      "[step] They don't match, so the answer is false, and the story tells you what is really true. || Answer:  False.  Europe was in nearly constant conflict."
     ]},
 
     { title: "Key Words", s: [
@@ -173,22 +173,21 @@ module.exports = {
     { title: "Think It Through", s: [
       "In this part you write a short answer, and the answer is a sentence from the story.",
       "Each question tells you which paragraph to look in, so go to that paragraph and don't read the whole story again.",
-      "In that paragraph one sentence is printed in bold italic, and that sentence is the answer.",
-      "Copy it exactly, word for word, onto your answer line.",
+      "In that paragraph one sentence is printed in bold italic, and that sentence is your answer, so copy it word for word onto your answer line.",
       "",
       "[story] Ravi read that Europe in the middle of the 800s was in nearly constant conflict.",
       "Muslim raiders hit Italy and France, and the Magyars attacked from the east.",
       "",
       "[walk] What was Europe like in the middle of the 800s? (Paragraph 1)",
       "[step] The question names paragraph 1, so go straight to it. || Paragraph 1",
-      "[step] Look for the bold italic sentence, which is the one that answers the question. || Ravi read that Europe in the middle of the 800s was in nearly constant conflict.",
+      "[step] Look for the sentence in bold italic, because that's the one that answers the question. || Ravi read that Europe in the middle of the 800s was in nearly constant conflict.",
       "[step] Copy that sentence exactly onto your answer line. || Answer:  Ravi read that Europe in the middle of the 800s was in nearly constant conflict."
     ]},
 
     { title: "Before You Start", s: [
       "Read the whole story once, all the way through, before you answer a single question.",
       "Then go one question at a time, and for each one find the paragraph that it names or talks about.",
-      "Put your finger on the sentence that holds the answer, so you are sure and not just guessing.",
+      "Put your finger on the sentence that holds the answer, so you know you're right and aren't just guessing.",
       "If you get stuck, come back to the part above that matches the kind of question and follow its example."
     ]}
   ],

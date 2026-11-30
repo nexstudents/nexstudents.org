@@ -90,7 +90,7 @@ module.exports = {
       "[ex] Theo stood at the edge of the skate park and his stomach twisted, because he had never tried the big ramp.",
       "",
       "That one is third-person limited, because the narrator says Theo and his, and we are still inside Theo's feelings.",
-      "The clue words are the name Theo, the pronoun he or his, and a twisting stomach that only Theo can feel.",
+      "The clue words are the name Theo, the word he or his, and a twisting stomach that only Theo can feel.",
       "",
       "[ex] Theo stood at the edge of the skate park and worried, while the girl beside him wondered if he would quit and the man at the fence thought about his lunch.",
       "",
@@ -99,9 +99,8 @@ module.exports = {
     ]},
 
     { title: "Whose Mind Are We In?", s: [
-      "A lot of questions on the sheet ask you to name the character whose mind you are in.",
-      "To find out, look for the person whose thoughts and feelings you are told.",
-      "That person is the one the narrator shows from the inside.",
+      "A lot of questions on the sheet ask you to name the character whose mind you're in.",
+      "To find out, look for the person whose thoughts and feelings you're told, because that's the one the narrator shows from the inside.",
       "",
       "[walk] A short passage, and whose mind it is.",
       "[story] Rosa pushed open the door of the lost-and-found office and hoped nobody would laugh at the pink backpack she was looking for.",
@@ -120,10 +119,8 @@ module.exports = {
 
     { title: "Tool One: Inside Lines and Outside Lines", s: [
       "The first tool is to sort each line of a story into two piles.",
-      "An inside line tells what the character thinks, feels or wants.",
-      "An outside line only tells what the character sees, hears or does.",
-      "A quick test is to ask whether a camera could film it.",
-      "A camera can film a person running, but it can't film a worry, so a worry is an inside line.",
+      "An inside line tells what the character thinks, feels or wants, and an outside line only tells what the character sees, hears or does.",
+      "A quick test is to ask whether a camera could film it, because a camera can film a person running but it can't film a worry, so a worry is an inside line.",
       "",
       "Here are six lines about an imaginary girl named Priya, who is waiting for a big envelope.",
       "",
@@ -134,10 +131,12 @@ module.exports = {
       "[ex] The mail carrier waved and drove away.",
       "",
       "That one is outside, because a camera could film it, and it only shows what Priya sees.",
+      "It tells you what happened, but not how Priya feels about it.",
       "",
       "[ex] Her hands were so cold that she could barely hold the letter.",
       "",
       "That one is inside, because it is a feeling in her body that only she can notice.",
+      "You could watch her hands all day and never know they were cold, unless the narrator told you.",
       "",
       "[ex] A dog barked two houses down.",
       "",
@@ -174,15 +173,14 @@ module.exports = {
     ]},
 
     { title: "What Third-Person Limited Does To a Reader", s: [
-      "Some questions ask what this point of view does to the way you read the story.",
-      "There are two answers, and they work for any story.",
-      "First, you only know what that one character knows, so some things stay a mystery until she finds them out.",
-      "Second, you feel close to her, because you are living inside her worries.",
+      "Some questions ask what this point of view does to you as a reader, and two answers work for any story.",
+      "First, you only know what that one character knows, so some things stay a mystery until the character finds them out.",
+      "Second, you feel close to that character, because you're living inside their worries.",
       "",
       "[ex] Jonah hurried into the hall because he was sure he had left the oven on, and nobody else in the house knew he was worried.",
       "",
       "Here you feel Jonah's worry because his is the only mind you can enter, and you don't know yet whether he was right.",
-      "A good tip is that when a question asks about the effect, you can think of the words close, mystery and only one person."
+      "So when a question asks about the effect, think of three ideas: you feel close, some things stay a mystery, and you only get one person's mind."
     ]},
 
     { title: "Check What You Read", s: [
@@ -198,8 +196,8 @@ module.exports = {
       "[step] Now cross out the choices that don't match, like she was happy or the captain told her to. || cross out the wrong ones",
       "[step] The choice left is that she didn't want the captain to see her anger. || Answer:  she hid her anger",
       "",
-      "Notice that the right choice came straight from the paragraph.",
-      "If you can point to the words that prove it, you have the right answer."
+      "The right choice came straight from the paragraph.",
+      "If you can point to the words that prove your choice, you've got the right answer."
     ]},
 
     { title: "True or False", s: [
@@ -218,7 +216,7 @@ module.exports = {
     { title: "Key Words", s: [
       "A key word question asks for one word, or a few, and the word is in the story.",
       "Read the question, find the paragraph it names, and look for the word that answers it.",
-      "Type the word the way it is written in the story.",
+      "Type the word just the way the story spells it.",
       "",
       "[walk] A made-up key word question.",
       "[story] Eli kept a small notebook where he wrote down every bird he saw, and he called it his sightings book.",
@@ -226,13 +224,12 @@ module.exports = {
       "[step] The words right after called are sightings book. || called it his sightings book",
       "[step] That is the answer, written just as the story has it. || Answer:  sightings book",
       "",
-      "If a key word question asks you to name a kind of point of view, the paragraph will name it too.",
-      "Look for the term and copy it exactly."
+      "If a key word question asks you to name a kind of point of view, the paragraph will name it too, so find the term and copy it exactly."
     ]},
 
     { title: "Inside or Outside", s: [
-      "This is the sort, where each line comes from a scene and you write INSIDE or OUTSIDE.",
-      "You already know the test, which is that a thought, a feeling or a want is inside, and a sight, a sound or an action is outside.",
+      "This part is a sort, which means each line comes from a scene and you write INSIDE or OUTSIDE next to it.",
+      "You already know the test: a thought, a feeling or a want is inside, and a sight, a sound or an action is outside.",
       "The sheet tells you which character's mind to use, so judge every line by that one person.",
       "",
       "[walk] Sort these lines about Noah, who is walking into a spelling bee.",
@@ -251,8 +248,7 @@ module.exports = {
 
     { title: "Think It Through", s: [
       "In this part you write an answer, and the answer is a sentence from the story.",
-      "The question names a paragraph, and one sentence in it is in bold italic.",
-      "Copy that sentence as your answer, word for word.",
+      "The question names a paragraph, and one sentence in it is printed in bold italic, so copy that sentence word for word as your answer.",
       "",
       "[walk] How to do a written answer.",
       "[step] Read the question and find the paragraph it names. || find the paragraph",
@@ -265,10 +261,9 @@ module.exports = {
 
     { title: "Before You Start", s: [
       "Read the whole story one time first, with no stopping.",
-      "On the first read, ask only one thing, which is whose mind you are in.",
+      "On the first read, ask yourself just one thing: whose mind am I in?",
       "Then go question by question, and for each one find the paragraph it names before you answer.",
-      "If you are stuck on a sort line, ask whether a camera could film it.",
-      "If you are stuck on what the reader can't know, think of the other characters as closed doors."
+      "If you're stuck on a sort line, ask whether a camera could film it, and if you're stuck on what the reader can't know, think of the other characters as closed doors."
     ]}
   ],
 

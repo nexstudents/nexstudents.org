@@ -67,7 +67,7 @@ module.exports = {
       "The sheet has nine problems in three parts, and in every one the letter shows up on both sides of the equals sign.",
       "You can't undo two letters at once, so your first job is to get the letters onto one side.",
       "Subtract the smaller letter term from both sides, and the letter disappears from that side.",
-      "After that it is a two-step equation, and you already know how to solve those.",
+      "After that it's a two-step equation, and you already know how to solve those.",
       "",
       "[walk] The plan for every problem on the sheet.",
       "[step] Subtract the smaller letter term from both sides, so the letters are on one side. || Step 1:  gather the letters",
@@ -102,7 +102,7 @@ module.exports = {
 
     { title: "Part B: One Solution, None, or Every Number", s: [
       "In Part B you simplify, and then the equation ends one of three ways.",
-      "It might give you one answer for the letter, like x = 5, and that is a normal solution.",
+      "It might give you one answer for the letter, like x = 5, and that's a normal solution.",
       "It might leave a false statement, like 4 = 7, and that means no solution, because no number can make it true.",
       "Or it might leave a true statement, like 5 = 5, and that means every number is a solution.",
       "",

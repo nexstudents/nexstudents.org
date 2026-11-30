@@ -67,7 +67,7 @@ module.exports = {
       "The sheet has ten problems in four parts, and every one of them needs a cleanup before you can solve it.",
       "Like terms are terms with the same letter, so 3x and 5x are like terms, and plain numbers go with plain numbers.",
       "When there are parentheses, the number outside multiplies every term inside.",
-      "After the cleanup you have a two-step equation, and you already know how to solve those.",
+      "After the cleanup you've got a two-step equation, and you already know how to solve those.",
       "",
       "[walk] The plan for every problem on the sheet.",
       "[step] Distribute the number outside the parentheses to every term inside. || Step 1:  distribute",

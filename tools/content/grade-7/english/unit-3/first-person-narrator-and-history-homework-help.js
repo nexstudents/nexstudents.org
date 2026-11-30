@@ -65,7 +65,7 @@ module.exports = {
   parts: [
     { title: "What This Sheet Asks You To Do", s: [
       "The sheet gives you a short story told by a character, and then it asks questions about it in five parts.",
-      "The questions are about who is telling the story, what he can know, and how to work out a mystery from clues.",
+      "The questions are about who is telling the story, what that narrator can know, and how to work out a mystery from clues.",
       "Every answer is in the story, so you never have to guess.",
       "Your job is to read once, and then go back and find the paragraph each question names.",
       "",
@@ -77,9 +77,8 @@ module.exports = {
 
     { title: "How to Spot a First-Person Narrator", s: [
       "Point of view is who is telling the story.",
-      "In first person the narrator is a character in the story, and he says I, me and my.",
-      "In third person an outside voice says he, she or they.",
-      "The first thing to look for is the word I, and if the I is a character in the story, you are in first person.",
+      "In first person the narrator is a character in the story who says I, me and my, but in third person an outside voice tells it and says he, she or they.",
+      "So the first thing to look for is the word I, and if that I is a character in the story, you're in first person.",
       "",
       "Here is the very same moment told two ways, so you can see the clue words.",
       "",
@@ -90,6 +89,7 @@ module.exports = {
       "[ex] Hal ran up the school steps, and his heart pounded because he knew he was late.",
       "",
       "That one is third person, because the clue words are Hal, his and he, and an outside voice is telling it.",
+      "Nothing happened differently, and only the voice telling it changed.",
       "",
       "Now look at the clue words in four more lines, and notice how I shows up each time.",
       "",
@@ -105,9 +105,9 @@ module.exports = {
     ]},
 
     { title: "What a First-Person Narrator Can and Can't Know", s: [
-      "A first-person narrator is a person inside the story, so he can only tell you what he saw, heard, did and guessed.",
-      "He can't read anyone else's mind, and he doesn't know what happens in a room he isn't in.",
-      "That means a first-person narrator often has to guess, and you can spot it in words like maybe, I thought and I guessed.",
+      "A first-person narrator is a person inside the story, so the narrator can only tell you what they saw, heard, did and guessed.",
+      "They can't read anyone else's mind, and they don't know what happens in a room they aren't in.",
+      "So a first-person narrator often has to guess, and you can spot it in words like maybe, I thought and I guessed.",
       "",
       "[walk] A passage, and what the narrator can't know.",
       "[story] I watched the baker count the loaves twice and then frown at the empty shelf.",
@@ -126,8 +126,7 @@ module.exports = {
     ]},
 
     { title: "Evidence and Conclusions", s: [
-      "Evidence is a clue in the text.",
-      "A conclusion is a decision you reach after putting several clues together.",
+      "Evidence is a clue in the text, and a conclusion is what you decide after putting several clues together.",
       "One clue can be a coincidence, but three clues that point the same way make a conclusion you can trust.",
       "The clues come from what a character says and does, and from how the other characters react to him.",
       "",
@@ -139,37 +138,40 @@ module.exports = {
       "[step] Clue three is how others react, because the boys went quiet and watched her. || clue 3:  others go quiet",
       "[step] All three point the same way, so a good conclusion is that she is keeping a secret. || Conclusion:  she is keeping a secret",
       "",
-      "[walk] Try one with your own three clues.",
+      "[walk] Try one: what do these three clues point to?",
       "[story] The postmaster smiled at everyone but checked his watch every time the clock tower rang.",
       "[story] He asked me to carry the mail bag because he had to leave early, and the clerks all winked at each other.",
       "[step] A clue he does is checking his watch whenever the clock rang. || clue 1:  checks his watch",
       "[step] A clue he says is that he has to leave early. || clue 2:  leaves early",
       "[step] A clue from others is that the clerks all winked. || clue 3:  clerks wink",
-      "[step] Together they point to him going to meet something planned in secret, but the narrator doesn't say what. || Conclusion:  a planned secret"
+      "[step] Together they point to him slipping away to something planned in secret, though the narrator never says what. || Conclusion:  a planned secret"
     ]},
 
     { title: "Two Kinds of Clues, Lots of Examples", s: [
       "The sheet sorts clues into two groups, so it helps to see plenty of each.",
-      "A DOES clue is something the character himself says or does.",
-      "A REACT clue is how other characters behave around him.",
+      "A DOES clue is something the character says or does, and a REACT clue is how the other characters behave around that character.",
       "",
       "Here are six lines about a boy named Wes, who is new in town.",
       "",
       "[ex] Wes locked the door of his cabin every time he went to the well.",
       "",
       "That is DOES, because it is something Wes does.",
+      "Locking the door just to walk to the well means he's guarding something inside.",
       "",
       "[ex] The shopkeeper moved the good knives behind the counter when Wes walked in.",
       "",
       "That is REACT, because it shows how the shopkeeper behaves around Wes.",
+      "A shopkeeper only hides the good knives from someone he doesn't trust yet.",
       "",
       "[ex] Wes said he had never been west of the river, but his boots were covered in red dust.",
       "",
       "That is DOES, because it is something Wes says and something he wears.",
+      "His words and his boots don't agree, and that's a clue he might be hiding where he came from.",
       "",
       "[ex] The children in the lane stopped playing and whispered when he passed.",
       "",
       "That is REACT, because it shows how the children behave around him.",
+      "Children whisper about a stranger when the grown-ups have been talking about him.",
       "",
       "[ex] Wes paid for his flour with a coin he turned over twice before handing it across.",
       "",
@@ -178,19 +180,19 @@ module.exports = {
       "[ex] The pastor shook his hand and invited him to supper.",
       "",
       "That is REACT, because it shows how the pastor behaves toward Wes.",
+      "Not everyone in town is afraid of him, so the clues don't all point the same way yet.",
       "",
       "Notice that the REACT clues are about other people, even though they teach you about Wes."
     ]},
 
     { title: "Historical Fiction", s: [
-      "Historical fiction is a made-up story set in the real past.",
-      "The people and the plot are invented, but the time and the place are real.",
-      "When a first-person narrator tells it, he often looks back from far away in time.",
+      "Historical fiction is a made-up story set in the real past, so the people and the plot are invented, but the time and the place are real.",
+      "When a first-person narrator tells it, the narrator is often looking back from many years later.",
       "",
       "[ex] My grandfather's wagon rolled into the town in 1871, and I was only six that spring.",
       "",
       "The clue words are a real year, wagon and I was only six, so this is a narrator looking back at the real past.",
-      "Look for dates, old-time objects like lanterns, trains and wagons, and a narrator saying he remembers."
+      "Look for dates, old-time objects like lanterns, trains and wagons, and a narrator saying they remember."
     ]},
 
     { title: "Check What You Read", s: [
@@ -205,8 +207,8 @@ module.exports = {
       "[step] That means a first-person narrator can't read his father's mind, so he has to guess. || can't read minds",
       "[step] The right choice is that he can only guess what other people are thinking. || Answer:  he has to guess",
       "",
-      "Notice that the right choice came straight from the paragraph.",
-      "If you can point to the words that prove it, you have the right answer."
+      "The right choice came straight from the paragraph.",
+      "If you can point to the words that prove your choice, you've got the right answer."
     ]},
 
     { title: "True or False", s: [
@@ -225,7 +227,7 @@ module.exports = {
     { title: "Key Words", s: [
       "A key word question asks for one word, or a few, and the word is in the story.",
       "Read the question, find the paragraph it names, and look for the word that answers it.",
-      "Type the word the way it is written in the story.",
+      "Type the word just the way the story spells it.",
       "",
       "[walk] A made-up key word question.",
       "[story] The old surveyor called his measuring chain the long rope of the land, and he never let anyone else carry it.",
@@ -238,9 +240,8 @@ module.exports = {
     ]},
 
     { title: "Which Kind of Clue?", s: [
-      "This is the sort, where each line is a clue and you write DOES or REACT.",
-      "DOES means the clue is something the character himself says or does.",
-      "REACT means the clue is how the other characters behave around him.",
+      "This part is a sort, which means each line is a clue and you write DOES or REACT next to it.",
+      "DOES means the clue is something the character says or does, and REACT means it's how the other characters behave around that character.",
       "A quick test is to ask who the sentence is mainly about.",
       "",
       "[walk] Sort these lines about a made-up traveler.",
@@ -257,8 +258,7 @@ module.exports = {
 
     { title: "Think It Through", s: [
       "In this part you write an answer, and the answer is a sentence from the story.",
-      "The question names a paragraph, and one sentence in it is in bold italic.",
-      "Copy that sentence as your answer, word for word.",
+      "The question names a paragraph, and one sentence in it is printed in bold italic, so copy that sentence word for word as your answer.",
       "",
       "[walk] How to do a written answer.",
       "[step] Read the question and find the paragraph it names. || find the paragraph",
@@ -271,10 +271,9 @@ module.exports = {
 
     { title: "Before You Start", s: [
       "Read the whole story one time first, with no stopping.",
-      "On the first read, ask only one thing, which is who is telling the story and what he can see.",
+      "On the first read, ask yourself just one thing: who is telling this story, and what can that person see?",
       "Then go question by question, and for each one find the paragraph it names before you answer.",
-      "If a question asks for a conclusion, look for three clues that point the same way.",
-      "If you are stuck on a clue, ask whether it is something the character does or how other people react."
+      "If a question asks for a conclusion, look for three clues that point the same way, and if you're stuck on a clue, ask whether it's something the character does or how other people react."
     ]}
   ],
 

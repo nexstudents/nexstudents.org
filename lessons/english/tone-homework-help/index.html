@@ -491,15 +491,15 @@ var ART = {
 var VISUALS = [
   { at: 20, kind: "Example", body: "The rain tapped on the bus window like a drum, and Marcus pressed his nose to the glass, grinning at every puddle." },
   { at: 22, kind: "Example", body: "The movie dragged on and on, and Tessa stared at the ceiling tiles and counted them again." },
-  { at: 24, kind: "Example", body: "The referee blew his whistle again, and Carlos slammed the ball down so hard that it bounced over the fence." },
-  { at: 26, kind: "Example", body: "Grandma set the birthday cake on the table, and Lucy stood tall and looked at every guest to be sure they saw it." },
-  { at: 28, kind: "Example", body: "The dentist's chair loomed in the corner, and Owen counted the steps to the door with a dry mouth." },
-  { at: 33, kind: "Example", body: "The old gym had high windows, a shiny floor and a scoreboard that buzzed to life each Friday night." },
-  { at: 35, kind: "Example", body: "The old gym had narrow windows, a scuffed floor and a scoreboard that squawked each Friday night." },
-  { at: 40, kind: "Example", body: "Mia spilled her juice all over the clean floor, and her brother said, \"Wow, you are so graceful.\"" },
-  { at: 42, kind: "Example", body: "Mia carried six plates to the table without dropping one, and her brother said, \"Wow, you are so graceful.\"" },
-  { at: 49, kind: "Example", body: "The writer sneered at the fussy rules of the club, but you the reader felt amused by the silly list." },
-  { at: 54, kind: "Example", body: "Ben dragged his feet toward the field, grumbling the whole way, but when he saw his friends waving he broke into a run and shouted their names." }
+  { at: 25, kind: "Example", body: "The referee blew his whistle again, and Carlos slammed the ball down so hard that it bounced over the fence." },
+  { at: 28, kind: "Example", body: "Grandma set the birthday cake on the table, and Lucy stood tall and looked at every guest to be sure they saw it." },
+  { at: 31, kind: "Example", body: "The dentist's chair loomed in the corner, and Owen counted the steps to the door with a dry mouth." },
+  { at: 35, kind: "Example", body: "The old gym had high windows, a shiny floor and a scoreboard that buzzed to life each Friday night." },
+  { at: 37, kind: "Example", body: "The old gym had narrow windows, a scuffed floor and a scoreboard that squawked each Friday night." },
+  { at: 43, kind: "Example", body: "Mia spilled her juice all over the clean floor, and her brother said, \"Wow, you are so graceful.\"" },
+  { at: 46, kind: "Example", body: "Mia carried six plates to the table without dropping one, and her brother said, \"Wow, you are so graceful.\"" },
+  { at: 52, kind: "Example", body: "The writer sneered at the fussy rules of the club, but you the reader felt amused by the silly list." },
+  { at: 56, kind: "Example", body: "Ben dragged his feet toward the field, grumbling the whole way, but when he saw his friends waving he broke into a run and shouted their names." }
 ];
 
 /* The worked problems, or [], then one "Watch It Explained" video, or null.
@@ -523,7 +523,7 @@ var PARTS = [
     "Tone is the attitude of a writer or speaker toward the person, the subject or the thing being talked about.",
     "An attitude is how someone feels about something, like thankful, bored, proud, angry or nervous.",
     "When you talk, your voice shows the tone, because you can sound happy or grumpy.",
-    "A writer has no voice on the page, so the tone has to live in the words he picks and the details he includes.",
+    "A writer has no voice on the page, so the tone has to live in the words the writer picks and the details the writer puts in.",
     "Those words are called clue words, and they are your evidence.",
     "",
     "Here is the whole skill in one question, and you can use it on any passage.",
@@ -544,24 +544,26 @@ var PARTS = [
     "[ex] The movie dragged on and on, and Tessa stared at the ceiling tiles and counted them again.",
     "",
     "The tone is bored, because the clue words are dragged on and on, stared at the ceiling and counted them again.",
+    "Counting ceiling tiles twice is what you do when nothing else is worth looking at.",
     "",
     "[ex] The referee blew his whistle again, and Carlos slammed the ball down so hard that it bounced over the fence.",
     "",
     "The tone is angry, because the clue words are slammed and so hard that it bounced over the fence.",
+    "Nobody slams a ball that hard when they feel calm.",
     "",
     "[ex] Grandma set the birthday cake on the table, and Lucy stood tall and looked at every guest to be sure they saw it.",
     "",
     "The tone is proud, because the clue words are stood tall and looked at every guest.",
+    "Lucy wants every person in the room to see what she made, and that's what pride looks like.",
     "",
     "[ex] The dentist's chair loomed in the corner, and Owen counted the steps to the door with a dry mouth.",
     "",
     "The tone is nervous, because the clue words are loomed, counted the steps to the door and dry mouth.",
     "",
-    "Every time, you can do the same thing, which is point at the words first and name the tone second."
+    "It works the same way every time: point at the words first, and name the tone second."
   ] },
   { title: "The Same Facts With Two Different Tones", s: [
-    "A writer can describe the exact same thing and make you feel two different ways.",
-    "The facts stay the same, and only the word choices change.",
+    "A writer can describe the exact same thing and make you feel two different ways, because the facts stay the same and only the word choices change.",
     "",
     "[ex] The old gym had high windows, a shiny floor and a scoreboard that buzzed to life each Friday night.",
     "",
@@ -570,6 +572,7 @@ var PARTS = [
     "[ex] The old gym had narrow windows, a scuffed floor and a scoreboard that squawked each Friday night.",
     "",
     "That writer is annoyed by the gym, because the clue words are narrow, scuffed and squawked.",
+    "Each of those words is a small complaint.",
     "",
     "The room didn't change, but the writer's attitude did, and you can find it in the words."
   ] },
@@ -580,26 +583,25 @@ var PARTS = [
     "[ex] Mia spilled her juice all over the clean floor, and her brother said, \"Wow, you are so graceful.\"",
     "",
     "The brother said the opposite of what he meant, so the tone is sarcastic.",
+    "Nobody who just spilled juice all over the floor is graceful, and he knows it.",
     "",
     "[ex] Mia carried six plates to the table without dropping one, and her brother said, \"Wow, you are so graceful.\"",
     "",
-    "Here the same words are sincere, because the situation backs them up.",
+    "Here the same words are sincere, which means he really means them, because this time the situation backs them up.",
     "To tell the difference, ask whether the words match what just happened."
   ] },
   { title: "Tone Is Not Mood", s: [
     "Tone and mood sound alike, but they belong to different people.",
-    "Tone is what the writer feels about the subject.",
-    "Mood is the feeling you get as a reader.",
-    "They are often close, but they aren't always the same thing.",
+    "Tone is what the writer feels about the subject, and mood is the feeling you get as the reader.",
+    "The two are often close, but they aren't always the same thing.",
     "",
     "[ex] The writer sneered at the fussy rules of the club, but you the reader felt amused by the silly list.",
     "",
-    "Here the tone is scornful, because that is the writer's attitude, and the mood is amused, because that is what the reader felt.",
-    "A good trick is to ask who has the feeling: if it is the writer, it is tone, and if it is you, it is mood."
+    "The writer looks down on those rules, so the tone is scornful, but you were laughing, so the mood is amused.",
+    "A good trick is to ask who has the feeling: if it's the writer, it's tone, and if it's you, it's mood."
   ] },
   { title: "When the Tone Changes", s: [
-    "A writer's attitude can shift as a piece goes on.",
-    "That is why you read all the way to the end before you decide on one tone.",
+    "A writer's attitude can shift as a piece goes on, which is why you read all the way to the end before you settle on one tone.",
     "",
     "[ex] Ben dragged his feet toward the field, grumbling the whole way, but when he saw his friends waving he broke into a run and shouted their names.",
     "",
@@ -616,8 +618,7 @@ var PARTS = [
     "[step] Swamp, bit and block of ice are all rough, unpleasant words. || rough words",
     "[step] So the attitude is that the writer dislikes the field, and the choice about harsh weather and a gloomy tone fits best. || Answer:  dislike, gloomy",
     "",
-    "Notice that you can cross out the choices that mention happy words, because those words are not in the paragraph.",
-    "If you can point to the words that prove it, you have the right answer."
+    "Notice that you can cross out the choices that mention happy words, because those words aren't in the paragraph, and if you can point to the words that prove your choice, you've got the right answer."
   ] },
   { title: "True or False", s: [
     "Each line is a statement, and you decide if it is True or False.",
@@ -634,7 +635,7 @@ var PARTS = [
   { title: "Key Words", s: [
     "A key word question asks for one word, or a few, and the word is in the story.",
     "Read the question, find the paragraph it names, and look for the word that answers it.",
-    "Type the word the way it is written in the story.",
+    "Type the word just the way the story spells it.",
     "",
     "[walk] A made-up key word question.",
     "[story] Pip loved the word hullabaloo, and he said it was the name for a noisy, excited crowd.",
@@ -642,11 +643,10 @@ var PARTS = [
     "[step] The word right before the crowd is hullabaloo. || hullabaloo",
     "[step] That is the answer, written just as the story has it. || Answer:  hullabaloo",
     "",
-    "When the question asks for a term, like a kind of feeling, look for the sentence that explains it.",
-    "The term is usually right next to its meaning."
+    "When the question asks for a term, like a kind of feeling, look for the sentence that explains it, because the term usually sits right next to its meaning."
   ] },
   { title: "Warm or Harsh", s: [
-    "This is the sort, where you read a clue word and write WARM or HARSH.",
+    "This part is a sort, which means you read each clue word and write WARM or HARSH next to it.",
     "A warm word is friendly, soft or pleasant, like a hug or a sunny afternoon.",
     "A harsh word is rough or unpleasant, like a scrape or a sour taste.",
     "Ask yourself how the word would feel if someone said it about you or your room.",
@@ -665,8 +665,7 @@ var PARTS = [
   ] },
   { title: "Think It Through", s: [
     "In this part you write an answer, and the answer is a sentence from the story.",
-    "The question names a paragraph, and one sentence in it is in bold italic.",
-    "Copy that sentence as your answer, word for word.",
+    "The question names a paragraph, and one sentence in it is printed in bold italic, so copy that sentence word for word as your answer.",
     "",
     "[walk] How to do a written answer.",
     "[step] Read the question and find the paragraph it names. || find the paragraph",
@@ -678,7 +677,7 @@ var PARTS = [
   ] },
   { title: "Before You Start", s: [
     "Read the whole story one time first, with no stopping.",
-    "On the first read, ask only one thing, which is how the writer feels about the subject.",
+    "On the first read, ask yourself just one thing: how does the writer feel about the subject?",
     "Then go question by question, and for each one find the paragraph it names before you answer.",
     "Always point at the clue words first, because the words are your evidence.",
     "If a character says something nice in a bad situation, check for sarcasm."
