@@ -2106,6 +2106,18 @@ a.lfoot-hw:hover{border-color:var(--lf-a);color:var(--lf-i)}
 .lfoot-hwst{display:block;margin-top:6px;font-weight:700;font-size:.88rem}
 .lfoot-hwst:empty{display:none}
 .lfoot-hwst.is-done{color:var(--laurel, #1c7a4a)}
+/* Show The Worksheet (homework help pages). The button is the same full-width row;
+   the sheet opens under it as white paper, because it IS a sheet of paper. */
+button.lfoot-hw{font:inherit;font-weight:600;cursor:pointer}
+button.lfoot-hw:hover{border-color:var(--lf-a)}
+.lfoot-rvbox{margin-top:12px}
+.lfoot-rvbox[hidden]{display:none}
+.lfoot-rvbar{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.lfoot-rvprint,.lfoot-rvopen{display:inline-flex;align-items:center;padding:8px 14px;
+  border:1px solid var(--lf-l);border-radius:999px;background:var(--lf-p);color:var(--lf-i);
+  font:inherit;font-size:.88rem;text-decoration:none;cursor:pointer}
+.lfoot-rvprint:hover,.lfoot-rvopen:hover{border-color:var(--lf-a)}
+.lfoot-rvframe{display:block;width:100%;height:1200px;border:0;border-radius:10px;background:#fff}
 
 /* ── prev / next ──────────────────────────────────────────────────────────
    🚨 SMALL ARROWS, NOT CARDS. Paul, 2026-09-19: "i want a smaller jump to the

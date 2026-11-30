@@ -400,6 +400,7 @@ const LESSONS = LESSON_SOURCES.flatMap(({ file, key }) => {
          has always had. The file sits beside the lesson's index.html. */
       thumb: L.shelf.thumb ? "/lessons/" + L.id + "/thumb.jpg" : null,
       seq: L.seq || null,
+      helpFor: L.helpFor || null,
     };
   });
 });
@@ -1131,7 +1132,11 @@ const unitPager = (shelfKey, units, note) => {
   const panels = units.map((u) => {
     const cards = u.items.map((it) => {
       const L = it.slug ? LESSONS.find((x) => x.href.indexOf("/" + it.slug + "/") !== -1) : null;
-      return L ? oneCard(L, it.label) : slotCard(it.label, it.title, "Not built yet.", it.thumb);
+      if (!L) return slotCard(it.label, it.title, "Not built yet.", it.thumb);
+      /* 🆕 A Homework Help page (`helpFor`, 2026-11-30) rides right behind its own lesson.
+         It is not a row in any unit file, so the year plan and the unit counts never see it. */
+      const helps = LESSONS.filter((x) => x.helpFor && x.helpFor === L.id);
+      return [oneCard(L, it.label)].concat(helps.map((h) => oneCard(h, it.label + " Help"))).join("\n        ");
     }).join("\n        ");
     const built = u.items.filter((it) => it.slug).length;
     return `<section class="unitpanel" data-unit="${u.n}" data-built="${built}" data-total="${u.items.length}" hidden>

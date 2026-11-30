@@ -6601,6 +6601,21 @@ function applySections(list){
   if ((d1.total && d1.done === d1.total) || (d2.total && d2.done === d2.total)) showScore();
   else paintStatus();
 }
+/* 🆕 A SECTION WITH NOTHING IN IT IS NOT DRAWN (2026-11-30). Homework Help pages carry no
+   word cards and no questions (Paul: "no vocab and no multiple choice options under it"),
+   and the three headings sat there empty. Same test secList() already uses. */
+(function(){
+  var have = secList().map(function(x){ return x.key; });
+  [["vocab", "day0"], ["set1", "day1"], ["set2", "day2"]].forEach(function(p){
+    var n = document.getElementById(p[1]);
+    if (n && have.indexOf(p[0]) === -1) n.style.display = "none";
+  });
+  /* no questions at all = no "write the answers out" note either */
+  if (have.indexOf("set1") === -1 && have.indexOf("set2") === -1) {
+    var dn = document.querySelector(".done-note");
+    if (dn) dn.style.display = "none";
+  }
+})();
 window.NSLessonSections = { list: secList, apply: applySections, off: function(){ return Object.keys(secOff); } };
 document.addEventListener("ns:sections", function(e){ applySections(e && e.detail && e.detail.hidden); });
 if (window.NSHiddenSections) applySections(window.NSHiddenSections);

@@ -93,6 +93,18 @@ a.lfoot-hw:hover{border-color:var(--lf-a);color:var(--lf-i)}
 .lfoot-hwst{display:block;margin-top:6px;font-weight:700;font-size:.88rem}
 .lfoot-hwst:empty{display:none}
 .lfoot-hwst.is-done{color:var(--laurel, #1c7a4a)}
+/* Show The Worksheet (homework help pages). The button is the same full-width row;
+   the sheet opens under it as white paper, because it IS a sheet of paper. */
+button.lfoot-hw{font:inherit;font-weight:600;cursor:pointer}
+button.lfoot-hw:hover{border-color:var(--lf-a)}
+.lfoot-rvbox{margin-top:12px}
+.lfoot-rvbox[hidden]{display:none}
+.lfoot-rvbar{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.lfoot-rvprint,.lfoot-rvopen{display:inline-flex;align-items:center;padding:8px 14px;
+  border:1px solid var(--lf-l);border-radius:999px;background:var(--lf-p);color:var(--lf-i);
+  font:inherit;font-size:.88rem;text-decoration:none;cursor:pointer}
+.lfoot-rvprint:hover,.lfoot-rvopen:hover{border-color:var(--lf-a)}
+.lfoot-rvframe{display:block;width:100%;height:1200px;border:0;border-radius:10px;background:#fff}
 
 /* ── prev / next ──────────────────────────────────────────────────────────
    🚨 SMALL ARROWS, NOT CARDS. Paul, 2026-09-19: "i want a smaller jump to the
@@ -201,8 +213,38 @@ function homeworkCta(L, ROOT, subjectHint) {
      ⚠️ Spliced by plain .replace into five templates: no dollar sign, no
      backtick anywhere in it. */
   const hw = 'hw/' + sheet.slug;
+  /* 🆕 HOMEWORK HELP PAGES (Paul, 2026-11-30): "it will only have click to reveal the
+     worksheet. he can either do it on the PC or print them out." `reveal: true` puts the
+     sheet INSIDE the lesson behind one button, in a same-origin frame that grows to fit,
+     with the sheet's own nav and top bar hidden. Print prints the frame, not this page.
+     ⚠️ Spliced by plain .replace: no dollar sign, no backtick. */
+  if (sheet.reveal) {
+    return '<div class="lfoot-rv">' +
+      '<button type="button" class="lfoot-hw lfoot-rvbtn" aria-expanded="false" aria-controls="lfootRvBox">Show The Worksheet' +
+      '<small>' + (sheet.note ? esc(sheet.note) : 'Do it on screen, or print it and do it on paper.') + '</small>' +
+      '<span class="lfoot-hwst" data-hw="' + esc(hw) + '"></span></button>' +
+      '<div class="lfoot-rvbox" id="lfootRvBox" hidden>' +
+      '<div class="lfoot-rvbar"><button type="button" class="lfoot-rvprint">Print It</button>' +
+      '<a class="lfoot-rvopen" href="' + href + '">Open It on Its Own Page</a></div>' +
+      '<iframe class="lfoot-rvframe" title="The worksheet" data-src="' + href + '" loading="lazy"></iframe>' +
+      '</div></div>' + lfootHwScript() + lfootRevealScript();
+  }
   return '<a class="lfoot-hw" href="' + href + '">Open The Homework Sheet' + note +
     '<span class="lfoot-hwst" data-hw="' + esc(hw) + '"></span></a>' + lfootHwScript();
+}
+/* The reveal: load the frame on first open, hide the sheet's own chrome inside it, and
+   keep the frame as tall as the sheet so the page scrolls once, not twice. */
+function lfootRevealScript() {
+  return '<script>(function(){var b=document.querySelector(".lfoot-rvbtn"),x=document.getElementById("lfootRvBox");' +
+    'if(!b||!x)return;var f=x.querySelector("iframe"),t=null;' +
+    'function fit(){try{var d=f.contentDocument;if(!d||!d.body)return;var h=d.documentElement.scrollHeight;if(h&&Math.abs(h-f.offsetHeight)>4)f.style.height=h+"px";}catch(e){}}' +
+    'f.addEventListener("load",function(){try{var d=f.contentDocument,s=d.createElement("style");' +
+    's.textContent="#nav,.bar,.scrim,.menucol,.cscrim,.cdrawer,.ascrim,.adrawer,.wrap .useline{display:none!important}body{padding-top:0!important;margin-top:0!important}";' +
+    'd.head.appendChild(s);}catch(e){}fit();if(!t)t=setInterval(fit,800);});' +
+    'b.addEventListener("click",function(){var open=x.hidden;x.hidden=!open;b.setAttribute("aria-expanded",open?"true":"false");' +
+    'b.firstChild.nodeValue=open?"Hide The Worksheet":"Show The Worksheet";if(open&&!f.getAttribute("src"))f.setAttribute("src",f.getAttribute("data-src"));});' +
+    'x.querySelector(".lfoot-rvprint").addEventListener("click",function(){try{f.contentWindow.focus();f.contentWindow.print();}catch(e){location.href=f.getAttribute("data-src");}});' +
+    '})();</script>';
 }
 function lfootHwScript() {
   return '<script>(function(){var e=document.querySelector(".lfoot-hwst");if(!e)return;var r=null;' +
@@ -294,6 +336,12 @@ function siblings(L) {
     gradeOf(o) === gradeOf(L) &&
     o.seq.unit === L.seq.unit &&
     o.seq.n === n) || null;
+  /* A Homework Help page sits at n + 0.5, right after its own lesson: back goes to that
+     lesson, forward to the lesson after it. Whole-number lessons never see a .5 one. */
+  if (L.helpFor) {
+    const base = Math.floor(L.seq.n);
+    return { prev: allLessons().find((o) => o.id === L.helpFor) || null, next: at(base + 1) };
+  }
   return { prev: at(L.seq.n - 1), next: at(L.seq.n + 1) };
 }
 

@@ -175,6 +175,19 @@ const LESSONS = [
   require('./content/grade-7/coding/unit-1/if-and-else'),
   require('./content/grade-7/coding/unit-1/a-timer-that-counts'),
   require('./content/grade-7/coding/unit-1/unit-1-review'),
+  /* Homework Help pages (2026-11-30): teaching only, Show The Worksheet at the bottom. */
+  require('./content/grade-7/maths/unit-16/solving-two-step-equations-homework-help'),
+  require('./content/grade-7/science/unit-9/why-we-could-not-live-without-fungi-homework-help'),
+  require('./content/grade-7/science/unit-9/fungi-and-what-they-break-down-homework-help'),
+  require('./content/grade-7/history/unit-3/towns-guilds-and-the-roads-between-them-homework-help'),
+  require('./content/grade-7/history/unit-3/the-vikings-and-the-kingdoms-they-made-homework-help'),
+  require('./content/grade-7/history/unit-3/the-norman-conquest-homework-help'),
+  require('./content/grade-7/maths/unit-16/solving-equations-with-variables-on-both-sides-homework-help'),
+  require('./content/grade-7/maths/unit-16/solving-equations-with-like-terms-and-parentheses-homework-help'),
+  require('./content/grade-7/maths/unit-15/solving-equations-using-multiplication-or-division-homework-help'),
+  require('./content/grade-7/english/unit-3/tone-homework-help'),
+  require('./content/grade-7/english/unit-3/third-person-limited-point-of-view-homework-help'),
+  require('./content/grade-7/english/unit-3/first-person-narrator-and-history-homework-help'),
 ];
 
 module.exports = { LESSONS };
