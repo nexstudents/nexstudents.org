@@ -501,11 +501,32 @@ var PARTS = [
     "Something is stuck to the letter, and you undo it by doing the opposite to both sides.",
     "Multiplying and dividing are opposites, so one undoes the other.",
     "If the letter is multiplied, you divide, and if the letter is divided, you multiply.",
+    "On this sheet only one thing is stuck to the letter, so steps 1 to 4 have nothing to do, and every problem is step 5 and then the check."
+  ] },
+  { title: "The Solving Order: Same Steps, Every Time", s: [
+    "Every equation on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+    "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
     "",
-    "[walk] The plan for every problem on the sheet.",
-    "[step] Look at what is stuck to the letter. || Step 1:  look",
-    "[step] Do the opposite to both sides, so the letter is alone. || Step 2:  × or ÷",
-    "[step] Put your answer back into the first equation to check it. || Step 3:  check"
+    "[walk] The Solving Order.",
+    "[step] Clear the parentheses by multiplying the number outside by every term inside. || 1.  Parentheses:  distribute",
+    "[step] Combine like terms on each side, letters with letters and plain numbers with plain numbers. || 2.  Combine like terms",
+    "[step] Get the letters onto one side by subtracting the smaller letter term from both sides. || 3.  Letters to one side",
+    "[step] Undo the adding or subtracting by doing the opposite to both sides. || 4.  Undo  +  or  -",
+    "[step] Undo the multiplying or dividing by doing the opposite to both sides. || 5.  Undo  ×  or  ÷",
+    "[step] Check by putting your answer back into the first equation. || 6.  Check",
+    "",
+    "When you work out a number, the rule is parentheses first, then multiplying and dividing, and adding and subtracting last.",
+    "Solving an equation runs that rule backward, because you're unwrapping the letter, and whatever got wrapped on last comes off first.",
+    "It's like socks and shoes: socks go on first and shoes go on second, but the shoes have to come off first.",
+    "That's why adding and subtracting get undone in step 4, before multiplying and dividing get undone in step 5.",
+    "",
+    "[walk] Watch every step in one problem: 2(x + 3) + x = x + 14.",
+    "[step] Step 1, parentheses: the 2 multiplies both the x and the 3. || 2x + 6 + x = x + 14",
+    "[step] Step 2, combine: 2x plus x is 3x on the left side. || 3x + 6 = x + 14",
+    "[step] Step 3, letters to one side: subtract x from both sides. || 2x + 6 = 14",
+    "[step] Step 4, undo the adding: subtract 6 from both sides. || 2x = 8",
+    "[step] Step 5, undo the multiplying: divide both sides by 2. || x = 4",
+    "[step] Check, doing the parentheses first: 4 plus 3 is 7, times 2 is 14, plus 4 is 18, and on the right 4 plus 14 is 18. || 2(4 + 3) + 4 = 18  and  4 + 14 = 18   ✓"
   ] },
   { title: "Part A: Divide to Solve", s: [
     "In Part A the letter is multiplied by a number, like 3x, which means 3 times x.",
@@ -580,7 +601,7 @@ var PARTS = [
     "[step] The sides match, so the answer is yes. || Yes   ✓"
   ] },
   { title: "Before You Start", s: [
-    "Every problem on the sheet uses the same idea you just watched.",
+    "Every problem on the sheet is step 5 of the solving order, which is the same idea you just watched.",
     "Look at what is stuck to the letter, and do the opposite to both sides.",
     "Divide if it is multiplied, multiply if it is divided, and keep an eye on the signs.",
     "Write each move on its own line, the way the examples did, and always check by putting your answer back in."

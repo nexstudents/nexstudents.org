@@ -72,13 +72,34 @@ module.exports = {
     { title: "What This Sheet Asks You To Do", s: [
       "The sheet has ten problems in four parts, and every one of them is a two-step equation.",
       "Two things happened to the letter, so you undo them one at a time, the last one first.",
-      "Think of socks and shoes: you put socks on first and shoes second, but you take the shoes off first.",
       "In an equation like 2x + 5 = 17, the letter was multiplied by 2 first and then 5 was added, so you take the 5 off first and then divide by 2.",
+      "On this sheet there are no parentheses, no like terms and no letters on both sides, so steps 1, 2 and 3 have nothing to do, and every problem starts at step 4."
+    ]},
+
+    { title: "The Solving Order: Same Steps, Every Time", s: [
+      "Every equation on these sheets gets solved with the same steps, in the same order, and that order never changes.",
+      "Some problems skip a step because there's nothing to do there, but you never jump ahead and then come back.",
       "",
-      "[walk] The plan for every problem on the sheet.",
-      "[step] Undo the adding or subtracting, on both sides. || Step 1:  + or -",
-      "[step] Undo the multiplying or dividing, on both sides. || Step 2:  × or ÷",
-      "[step] Put your answer back into the first equation to check it. || Step 3:  check"
+      "[walk] The Solving Order.",
+      "[step] Clear the parentheses by multiplying the number outside by every term inside. || 1.  Parentheses:  distribute",
+      "[step] Combine like terms on each side, letters with letters and plain numbers with plain numbers. || 2.  Combine like terms",
+      "[step] Get the letters onto one side by subtracting the smaller letter term from both sides. || 3.  Letters to one side",
+      "[step] Undo the adding or subtracting by doing the opposite to both sides. || 4.  Undo  +  or  -",
+      "[step] Undo the multiplying or dividing by doing the opposite to both sides. || 5.  Undo  ×  or  ÷",
+      "[step] Check by putting your answer back into the first equation. || 6.  Check",
+      "",
+      "When you work out a number, the rule is parentheses first, then multiplying and dividing, and adding and subtracting last.",
+      "Solving an equation runs that rule backward, because you're unwrapping the letter, and whatever got wrapped on last comes off first.",
+      "It's like socks and shoes: socks go on first and shoes go on second, but the shoes have to come off first.",
+      "That's why adding and subtracting get undone in step 4, before multiplying and dividing get undone in step 5.",
+      "",
+      "[walk] Watch every step in one problem: 2(x + 3) + x = x + 14.",
+      "[step] Step 1, parentheses: the 2 multiplies both the x and the 3. || 2x + 6 + x = x + 14",
+      "[step] Step 2, combine: 2x plus x is 3x on the left side. || 3x + 6 = x + 14",
+      "[step] Step 3, letters to one side: subtract x from both sides. || 2x + 6 = 14",
+      "[step] Step 4, undo the adding: subtract 6 from both sides. || 2x = 8",
+      "[step] Step 5, undo the multiplying: divide both sides by 2. || x = 4",
+      "[step] Check, doing the parentheses first: 4 plus 3 is 7, times 2 is 14, plus 4 is 18, and on the right 4 plus 14 is 18. || 2(4 + 3) + 4 = 18  and  4 + 14 = 18   ✓"
     ]},
 
     { title: "Part A: Subtract or Add, Then Divide", s: [
@@ -86,9 +107,9 @@ module.exports = {
       "Your first move is the opposite of that plus or minus, and your second move is dividing.",
       "",
       "[walk] Solve 3x + 4 = 25.",
-      "[step] The last thing done to x was adding 4, so subtract 4 from both sides. || 3x + 4 - 4 = 25 - 4",
+      "[step] Step 4, undo the adding: the last thing done to x was adding 4, so subtract 4 from both sides. || 3x + 4 - 4 = 25 - 4",
       "[step] That leaves 3x on the left. || 3x = 21",
-      "[step] Now undo the times 3 by dividing both sides by 3. || 3x ÷ 3 = 21 ÷ 3",
+      "[step] Step 5, undo the multiplying: divide both sides by 3. || 3x ÷ 3 = 21 ÷ 3",
       "[step] So x is 7. || x = 7",
       "[step] Check it: 3 times 7 is 21, plus 4 is 25, so it works. || 3(7) + 4 = 25   ✓",
       "",
@@ -109,9 +130,9 @@ module.exports = {
       "You still take the plus or minus off first, but the second move is multiplying, because multiplying undoes dividing.",
       "",
       "[walk] Solve a/4 + 2 = 7.",
-      "[step] Subtract 2 from both sides. || a/4 + 2 - 2 = 7 - 2",
+      "[step] Step 4, undo the adding: subtract 2 from both sides. || a/4 + 2 - 2 = 7 - 2",
       "[step] That leaves a over 4. || a/4 = 5",
-      "[step] The letter was divided by 4, so multiply both sides by 4. || a/4 × 4 = 5 × 4",
+      "[step] Step 5, undo the dividing: the letter was divided by 4, so multiply both sides by 4. || a/4 × 4 = 5 × 4",
       "[step] So a is 20. || a = 20",
       "[step] Check: 20 divided by 4 is 5, plus 2 is 7. || 20/4 + 2 = 7   ✓",
       "",
@@ -127,9 +148,9 @@ module.exports = {
       "This is the part where most mistakes happen, so slow down on the last line.",
       "",
       "[walk] Solve 12 - 3x = 27.",
-      "[step] The 12 is added to -3x, so subtract 12 from both sides. || 12 - 3x - 12 = 27 - 12",
+      "[step] Step 4, undo the adding: the 12 is added to negative 3x, so subtract 12 from both sides. || 12 - 3x - 12 = 27 - 12",
       "[step] That leaves -3x, with the minus sign still there. || -3x = 15",
-      "[step] Divide both sides by -3, not by 3. || -3x ÷ -3 = 15 ÷ -3",
+      "[step] Step 5, undo the multiplying: divide both sides by negative 3, not by 3. || -3x ÷ -3 = 15 ÷ -3",
       "[step] A positive divided by a negative is negative, so x is -5. || x = -5",
       "[step] Check: 3 times -5 is -15, and 12 minus -15 is 12 + 15, which is 27. || 12 - 3(-5) = 27   ✓",
       "",
@@ -167,7 +188,7 @@ module.exports = {
 
     { title: "Before You Start", s: [
       "Every problem on the sheet uses the same three moves you just watched.",
-      "Take off the plus or minus first, then multiply or divide, then check by putting your answer back in.",
+      "Start at step 4 and take off the plus or minus, then do step 5 and multiply or divide, and then check by putting your answer back in.",
       "If the letter has a minus sign in front of it, the number you divide by is negative.",
       "Write each move on its own line, the way the examples did, so you can find a mistake if one sneaks in."
     ]}
