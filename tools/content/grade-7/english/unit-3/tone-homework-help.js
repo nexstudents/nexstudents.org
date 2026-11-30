@@ -146,7 +146,7 @@ module.exports = {
       "",
       "[ex] Mia carried six plates to the table without dropping one, and her brother said, \"Wow, you are so graceful.\"",
       "",
-      "Here the same words are sincere, which means he really means them, because this time the situation backs them up.",
+      "This time the same words are sincere, which means honest, because the situation backs them up.",
       "To tell the difference, ask whether the words match what just happened."
     ]},
 
@@ -180,7 +180,8 @@ module.exports = {
       "[step] Swamp, bit and block of ice are all rough, unpleasant words. || rough words",
       "[step] So the attitude is that the writer dislikes the field, and the choice about harsh weather and a gloomy tone fits best. || Answer:  dislike, gloomy",
       "",
-      "Notice that you can cross out the choices that mention happy words, because those words aren't in the paragraph, and if you can point to the words that prove your choice, you've got the right answer."
+      "You can cross out any choice that talks about happy words, because those words aren't in the paragraph.",
+      "If you can point to the words that prove your choice, you've got the right answer."
     ]},
 
     { title: "True or False", s: [
@@ -189,7 +190,7 @@ module.exports = {
       "Then go back to the paragraph and find the line that proves it either way.",
       "",
       "[walk] Three made-up statements about the soccer field paragraph above.",
-      "[step] The statement says the wind was strong, and the story says it bit through every jacket, so it is True. || True",
+      "[step] The statement says the wind was cold, and the story says it bit through every jacket, so it is True. || True",
       "[step] The statement says the bench felt warm, but the story says it felt like a block of ice, so it is False. || False",
       "[step] The statement says the writer used rough words, and swamp and bit are rough, so it is True. || True",
       "",
@@ -204,7 +205,7 @@ module.exports = {
       "[walk] A made-up key word question.",
       "[story] Pip loved the word hullabaloo, and he said it was the name for a noisy, excited crowd.",
       "[step] The question is what Pip called a noisy, excited crowd, so find the sentence about the crowd. || find: crowd",
-      "[step] The word right before the crowd is hullabaloo. || hullabaloo",
+      "[step] The sentence says hullabaloo is the name for a noisy, excited crowd. || hullabaloo = a noisy, excited crowd",
       "[step] That is the answer, written just as the story has it. || Answer:  hullabaloo",
       "",
       "When the question asks for a term, like a kind of feeling, look for the sentence that explains it, because the term usually sits right next to its meaning."

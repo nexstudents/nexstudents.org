@@ -83,8 +83,8 @@ module.exports = {
       "Many fungi feed on things that have died, and a fungus takes in its food in a very different way than you do.",
       "Fungi have more than one way of making new fungi, and the story on your sheet names them.",
       "Yeast is a fungus that helps us, because it is what makes a loaf of bread puffy.",
-      "A lichen is a fungus and an alga living together, and each one helps the other.",
-      "The story on your sheet tells about these ideas in more detail, so read it slowly and take your time."
+      "Our own examples below use a lichen, which is a fungus and an alga living together, where each one helps the other.",
+      "The story on your sheet tells about the first four ideas in more detail, so read it slowly and take your time."
     ]},
 
     { title: "Check What You Read", s: [

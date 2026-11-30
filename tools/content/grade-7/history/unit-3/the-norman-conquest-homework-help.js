@@ -139,16 +139,16 @@ module.exports = {
       "Type the word or words exactly as the story spells them, and you don't need to write a whole sentence.",
       "",
       "[story] Ben's teacher said that the war which that tangle helped start was called the Hundred Years' War.",
-      "She said that 1066 was a year in which England's crown changed hands three times.",
+      "She said that in 1066 England fought three battles, and the last one was called Hastings.",
       "",
       "[walk] What was the war called that the tangle helped start?",
       "[step] Look for the clue words helped start, and find the sentence that has them. || Paragraph:  Ben's teacher said that the war which that tangle helped start was called the Hundred Years' War.",
       "[step] The name sits right after the words was called, so it is the thing being asked for. || was called  →  the Hundred Years' War",
       "[step] Type the name of the war just the way the story spells it. || Answer:  Hundred Years' War",
       "",
-      "[walk] Try one: how many times did England's crown change hands in 1066?",
-      "[step] The second sentence has the clue words crown changed hands. || Paragraph:  ...England's crown changed hands three times.",
-      "[step] It says three times, so type the word three. || Answer:  three"
+      "[walk] Try one: what was the last battle of 1066 called?",
+      "[step] The second sentence has the clue words last one, and the name sits right after was called. || Paragraph:  ...the last one was called Hastings.",
+      "[step] Type the name just the way the story spells it. || Answer:  Hastings"
     ]},
 
     { title: "Who Claimed the Crown", s: [
