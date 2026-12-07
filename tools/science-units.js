@@ -235,14 +235,14 @@ const LIFE = {
     {
       n: 10, page: 228, title: "Meet the Plants", book: "Introduction to Plants", bookUnit: 4, bookUnitTitle: "Plants",
       items: [
-        { label: "10-1", title: "What Makes a Plant a Plant", book: "Characteristics of Plants", page: 230, kind: "lesson" },
-        { label: "10-2", title: "Mosses, Ferns, and Plants Without Seeds", book: "Seedless Plants", page: 236, kind: "lesson" },
-        { label: "10-3", title: "Peat, Fuel, and Using a Bog", book: "Science and Society: Peat Moss as Fuel", page: 245, kind: "lesson" },
+        { label: "10-1", title: "What Makes a Plant a Plant", book: "Characteristics of Plants", page: 230, kind: "lesson", slug: "science/what-makes-a-plant-a-plant" },
+        { label: "10-2", title: "Mosses, Ferns, and Plants Without Seeds", book: "Seedless Plants", page: 236, kind: "lesson", slug: "science/mosses-ferns-and-plants-without-seeds" },
+        { label: "10-3", title: "Peat, Fuel, and Using a Bog", book: "Science and Society: Peat Moss as Fuel", page: 246, kind: "lesson", slug: "science/peat-fuel-and-using-a-bog" },
         { label: "T", title: "Technology: Oil from Desert Plants", page: 235, kind: "feature" },
         { label: "PS", title: "Problem Solving: What Is in Nature's Medicine Chest?", page: 240, kind: "feature" },
         { label: "10-1A", title: "Activity: Comparing Mosses and Liverworts", page: 239, kind: "activity" },
         { label: "10-2A", title: "Activity: The Life Cycle of a Fern", page: 246, kind: "activity" },
-        { label: "10-4", title: "Unit 10 Review: Meet the Plants", kind: "review" },
+        { label: "10-4", title: "Unit 10 Review: Meet the Plants", kind: "review", slug: "science/unit-10-review-meet-the-plants" },
       ],
     },
     {

@@ -72,6 +72,7 @@ const ALLOW = [
   /* 🚨 KJV SCRIPTURE STAYS VERBATIM, British spelling and all. Paul, 2026-10-05:
      "Bible verses can stay KJV don't correct those." Allow the verse, never edit it. */
   "or one member be honoured, all the members rejoice with it",   /* 1 Corinthians 12:26, KJV */
+  "but his neighbour cometh and searcheth him",   /* Proverbs 18:17, KJV */
 ];
 
 function walk(dir, out) {

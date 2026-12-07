@@ -743,9 +743,13 @@ const HOLT7 = {
       L("Third-Person Limited Point of View", "The No-Guitar Blues (Gary Soto)", "216-225", ["7.RL.2.B"], { slug: "english/third-person-limited-point-of-view" }),
       L("Tone", "Madam and the Rent Man (Langston Hughes)", "226-229", ["7.RL.2.C"], { slug: "english/tone" }),
       L("First-Person Narrator and History", "Bargain (A. B. Guthrie)", "230-243", ["7.RL.2.B", "7.RL.3.B", "7.RL.3.C"], { slug: "english/first-person-narrator-and-history" }),
+      /* ⏭️ SKIPPED FOR KOLTEN (Paul, 2026-12-07: "drop it and jump ahead"). Conflict was already taught
+         in U1-L1, U1-L2 and 3-1, and Kolten said the lessons repeat. The row STAYS so the public plan keeps
+         the book's order and weeks he already finished do not re-pace (removing it moved weeks 10-12).
+         Never build or assign it for him; his English goes 3-6 → 3-8. */
       L("External and Internal Conflict", "Amigo Brothers (Piri Thomas)", "244-256", ["7.RL.2.D"]),
-      L("Judging a Persuasive Message", "Reading for Life: Evaluating a Persuasive Message", "266", ["7.RI.2.D", "7.SL.1.B"]),
-      L("Supporting a Position: Plan and Draft", "Writer's Workshop: Supporting a Position", "260-263", ["7.W.2.A.c"]),
+      L("Judging a Persuasive Message", "Reading for Life: Evaluating a Persuasive Message", "266", ["7.RI.2.D", "7.SL.1.B"], { slug: "english/judging-a-persuasive-message" }),
+      L("Supporting a Position: Plan and Draft", "Writer's Workshop: Supporting a Position", "260-263", ["7.W.2.A.c"], { slug: "english/supporting-a-position-plan-and-draft" }),
       L("Supporting a Position: Revise", "Writer's Workshop + Sentence Workshop: Run-on Sentences", "264-265", ["7.W.3.A.a", "7.W.3.A.c"]),
       REVIEW(3, "Point of View and Argument"),
     ]},

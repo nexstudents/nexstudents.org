@@ -40,9 +40,10 @@ const PREALG = {
       { label: "3.1", title: "Solving Two-Step Equations", page: 120, kind: "lesson", slug: "maths/solving-two-step-equations" },
       { label: "3.2", title: "Solving Equations with Like Terms and Parentheses", page: 125, kind: "lesson", slug: "maths/solving-equations-with-like-terms-and-parentheses" },
       { label: "3.3", title: "Solving Equations with Variables on Both Sides", page: 131, kind: "lesson", slug: "maths/solving-equations-with-variables-on-both-sides" },
-      { label: "3.4", title: "Solving Inequalities Using Addition or Subtraction", page: 138, kind: "lesson" },
-      { label: "3.5", title: "Solving Inequalities Using Multiplication or Division", page: 144, kind: "lesson" },
-      { label: "3.6", title: "Solving Multi-Step Inequalities", page: 149, kind: "lesson" },
+      { label: "3.4", title: "Solving Inequalities Using Addition or Subtraction", page: 138, kind: "lesson", slug: "maths/solving-inequalities-using-addition-or-subtraction" },
+      { label: "3.5", title: "Solving Inequalities Using Multiplication or Division", page: 144, kind: "lesson", slug: "maths/solving-inequalities-using-multiplication-or-division" },
+      { label: "3.6", title: "Solving Multi-Step Inequalities", page: 149, kind: "lesson", slug: "maths/solving-multi-step-inequalities" },
+      { label: "Ch 3 Review", title: "Chapter 3 Review", page: 154, kind: "review", slug: "maths/chapter-3-review" },
     ]},
   ],
 };

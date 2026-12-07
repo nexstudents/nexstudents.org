@@ -175,9 +175,11 @@ const WORLD = {
           leif: "U3 L8: The Norman Conquest", mcdougal: null,
           slug: "history/the-norman-conquest" },
         { label: "3-9", title: "Kings, Law, and Magna Carta", kind: "lesson",
-          leif: "U3 L9: Kingship, Law, and Magna Carta", mcdougal: "Ch10 §4" },
+          leif: "U3 L9: Kingship, Law, and Magna Carta", mcdougal: "Ch10 §4",
+          slug: "history/kings-law-and-magna-carta" },
         { label: "3-10", title: "Unit 3 Review: Life Under Feudalism", kind: "review",
-          leif: "U3 L10: Review of Feudal Europe", mcdougal: null },
+          leif: "U3 L10: Review of Feudal Europe", mcdougal: null,
+          slug: "history/unit-3-review" },
       ],
     },
     {

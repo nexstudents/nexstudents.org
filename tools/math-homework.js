@@ -2575,6 +2575,278 @@ sheet({
   ],
 }),
 
+sheet({
+  slug: "solving-inequalities-using-addition-or-subtraction-homework", lesson: "maths/solving-inequalities-using-addition-or-subtraction",
+  includedWith: "maths/solving-inequalities-using-addition-or-subtraction",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
+  online: true,
+  title: "Solving Inequalities Using Addition or Subtraction: Homework",
+  dek: "Solve with the same moves as an equation, then show the crowd of answers on a number line.",
+  blurb: "Homework for Pre-Algebra 3.4. Open and closed circles in plain English, a worked example one line at a time, ten problems with a theme park and an answer key.",
+  contains: [
+    "What an inequality says, and when the circle is open or closed",
+    "A worked example with the reason for each line",
+    "Adding and subtracting, and graphing the answer",
+    "Theme-park word problems",
+    "An answer key",
+  ],
+  eyebrow: "Pre-Algebra &middot; 3.4",
+  signoff: "Do the same move to both sides, leave the symbol alone, then graph and check.",
+  howTo: {
+    steps: [
+      "An inequality has a whole crowd of answers. x > 3 means every number bigger than 3.",
+      "Solve it like an equation: undo the adding or subtracting on both sides. The symbol stays the same.",
+      "Graph it. Open circle for less than and greater than. Closed circle for at most and at least. Shade the side that works.",
+      "Check by trying one number from the shaded side in the first inequality.",
+    ],
+    example: {
+      problem: "Solve x - 9 > 2, graph it, and check it.",
+      work: [
+        ["Start with the inequality.", "x - 9 > 2"],
+        ["Nine is subtracted, so add 9 to both sides.", "x - 9 + 9 > 2 + 9"],
+        ["Simplify.", "x > 11"],
+        ["Greater than leaves 11 out, so draw an open circle on 11 and shade to the right.", "open circle at 11, shade right"],
+        ["Try 13, from the shaded side.", "13 - 9 > 2 is 4 > 2, true, so it checks"],
+      ],
+    },
+  },
+  parts: [
+    { kind: "solve", heading: "Add or Subtract to Solve",
+      note: "Undo the adding or subtracting on both sides. The symbol stays.",
+      key: "the answers. A full answer shows the same move on both sides.",
+      items: [
+        q("x + 8 < 15", "x < 7", "15-8"),
+        q("y - 4 ≥ 9", "y ≥ 13", "9+4"),
+        q("n + 12 > 5", "n > -7", "5-12"),
+        q("-2 ≤ k - 6", "k ≥ 4, because -2 ≤ k - 6 becomes 4 ≤ k", "-2+6"),
+      ] },
+    { kind: "solve", heading: "Circles and Checking",
+      note: "Write open or closed, or yes or no. Then graph the last one.",
+      key: "open or closed, yes or no, and the graph.",
+      items: [
+        Object.assign(q("Is the circle open or closed for x ≥ 6?", "Closed. The 6 itself counts."), { check: "closed" }),
+        Object.assign(q("Is the circle open or closed for x < -2?", "Open. The -2 itself is left out."), { check: "open" }),
+        Object.assign(q("Is 7 a solution of x - 5 ≥ 3? Write yes or no.", "No. 7 - 5 = 2, and 2 is not at least 3."), { check: "no" }),
+        { problem: "Graph x > 2 on this number line.", numberline: { from: 0, to: 6, step: 1 }, answer: "Open circle on 2, shade to the right" },
+      ] },
+    { kind: "solve", heading: "Theme Park Word Problems",
+      note: "Write the inequality first, solve it, then say what it means.",
+      key: "the inequality and the answer in words.",
+      items: [
+        q("Dani is allowed at most 22 tickets and has used 7. How many more tickets t can she spend?", "t ≤ 15, so at most 15 more tickets", "22-7"),
+        q("A locker holds at most 30 pounds, and a bag weighs 18 pounds. How many more pounds w can go in?", "w ≤ 12, so at most 12 more pounds", "30-18"),
+      ] },
+  ],
+}),
+
+sheet({
+  slug: "solving-inequalities-using-multiplication-or-division-homework", lesson: "maths/solving-inequalities-using-multiplication-or-division",
+  includedWith: "maths/solving-inequalities-using-multiplication-or-division",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
+  online: true,
+  title: "Solving Inequalities Using Multiplication or Division: Homework",
+  dek: "Multiply or divide both sides, and turn the symbol around only when that number is negative.",
+  blurb: "Homework for Pre-Algebra 3.5. When the symbol flips and when it does not, a worked example one line at a time, eleven problems with a road trip and an answer key.",
+  contains: [
+    "The one question: is the number I multiply or divide by negative?",
+    "A worked example with the reason for each line",
+    "Flip and no flip, side by side",
+    "Road-trip word problems",
+    "An answer key",
+  ],
+  eyebrow: "Pre-Algebra &middot; 3.5",
+  signoff: "Ask the flip question every time: was the number I divided by negative?",
+  howTo: {
+    steps: [
+      "Multiply or divide both sides to get the letter alone, the same as with an equation.",
+      "Then ask one question: is the number I multiplied or divided by negative? If yes, turn the symbol around. If no, leave it.",
+      "A negative somewhere in the problem does not count. 6x > -30 has a -30, but you divide by 6, so x > -5 and the symbol stays.",
+      "Check with one number from the shaded side.",
+    ],
+    example: {
+      problem: "Solve -5x > 35 and check it.",
+      work: [
+        ["Start with the inequality.", "-5x > 35"],
+        ["Divide both sides by -5. That number is negative, so reverse the symbol.", "-5x/-5 < 35/-5"],
+        ["Simplify.", "x < -7"],
+        ["Try -10, from the shaded side.", "-5(-10) > 35 is 50 > 35, true, so it checks"],
+      ],
+    },
+  },
+  parts: [
+    { kind: "solve", heading: "Divide, Then Decide",
+      note: "Ask the flip question each time.",
+      key: "the answers. A full answer shows the division and says whether the symbol flipped.",
+      items: [
+        q("4x > 28", "x > 7", "28/4"),
+        q("-3x ≤ 21", "x ≥ -7", "21/-3"),
+        q("-9m > -45", "m < 5", "-45/-9"),
+        q("-12 < 4n", "n > -3, because -12 < 4n is the same as 4n > -12", "-12/4"),
+      ] },
+    { kind: "solve", heading: "Multiply, Then Decide",
+      note: "The letter is divided here. Multiply both sides.",
+      key: "the answers.",
+      items: [
+        q("x/6 < -2", "x < -12", "6*-2"),
+        q("x/-5 ≥ 3", "x ≤ -15", "-5*3"),
+      ] },
+    { kind: "solve", heading: "Flip or No Flip",
+      note: "Write yes or no, then fix the work.",
+      key: "yes or no, and the fix.",
+      items: [
+        Object.assign(q("Does the symbol flip when you solve -8x > 40? Write yes or no.", "Yes. You divide by -8, which is negative: x < -5."), { check: "yes" }),
+        Object.assign(q("A student solved 7x > -63 and wrote x < -9. Describe and correct the error.", "x > -9. The student flipped the symbol, but 7 is positive, so it should stay."), { check: "-9" }),
+      ] },
+    { kind: "solve", heading: "Road Trip",
+      note: "Write the inequality, solve it, and say what it means.",
+      key: "the inequality and the answer in words.",
+      items: [
+        q("Gas costs $4 a gallon. The gas budget is at most $52. How many gallons g can the family buy?", "g ≤ 13, so at most 13 gallons", "52/4"),
+        q("A 420-mile drive should take no more than 7 hours. What average speed s in miles per hour is needed?", "s ≥ 60, so at least 60 miles per hour", "420/7"),
+        q("Songs on the trip playlist are 3 minutes long, and the playlist must fill at least 75 minutes. How many songs n?", "n ≥ 25, so at least 25 songs", "75/3"),
+      ] },
+  ],
+}),
+
+sheet({
+  slug: "solving-multi-step-inequalities-homework", lesson: "maths/solving-multi-step-inequalities",
+  includedWith: "maths/solving-multi-step-inequalities",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
+  online: true,
+  title: "Solving Multi-Step Inequalities: Homework",
+  dek: "The same solving order as an equation, flip only for a negative, and say what the answer means.",
+  blurb: "Homework for Pre-Algebra 3.6. The solving order for an inequality in plain English, a worked example one line at a time, ten problems with a lake and kayaks, and an answer key.",
+  contains: [
+    "The solving order, with the flip rule added",
+    "A worked example with the reason for each line",
+    "Parentheses, like terms and letters on both sides",
+    "Save-up and rent-or-buy word problems",
+    "An answer key",
+  ],
+  eyebrow: "Pre-Algebra &middot; 3.6",
+  signoff: "Same order as an equation. Flip only for a negative. Say it in words.",
+  howTo: {
+    steps: [
+      "The order is the same as for an equation: 1) distribute, 2) combine like terms, 3) letters to one side, 4) undo adding or subtracting, 5) undo multiplying or dividing, 6) check.",
+      "Flip the symbol only on step 5, and only when you multiply or divide by a negative.",
+      "Tip: subtract the smaller letter term so the letter ends up positive. Then you never need to flip.",
+      "For a word problem, finish with a sentence that says what the answer means.",
+    ],
+    example: {
+      problem: "Solve 2(x + 1) - 5x > 11 and check it.",
+      work: [
+        ["Start with the inequality.", "2(x + 1) - 5x > 11"],
+        ["Distribute the 2.", "2x + 2 - 5x > 11"],
+        ["Combine like terms: 2x - 5x is -3x.", "-3x + 2 > 11"],
+        ["Subtract 2 from both sides.", "-3x > 9"],
+        ["Divide both sides by -3. That is negative, so reverse the symbol.", "x < -3"],
+        ["Try -5, from the shaded side.", "2(-5 + 1) - 5(-5) = -8 + 25 = 17, and 17 > 11, so it checks"],
+      ],
+    },
+  },
+  parts: [
+    { kind: "solve", heading: "Two Steps",
+      note: "Undo the adding or subtracting first. Ask the flip question at the last step.",
+      key: "the answers. A full answer shows each move and the flip decision.",
+      items: [
+        q("3x + 5 < 20", "x < 5", "(20-5)/3"),
+        q("4y - 9 ≥ 7", "y ≥ 4", "(7+9)/4"),
+        q("-2n + 6 > 14", "n < -4", "(14-6)/-2"),
+      ] },
+    { kind: "solve", heading: "Clean Up First",
+      note: "Distribute or combine like terms before anything else.",
+      key: "the answers.",
+      items: [
+        q("5(x - 2) ≤ 25", "x ≤ 7", "25/5+2"),
+        q("3x + 2x - 4 > 21", "x > 5", "(21+4)/5"),
+      ] },
+    { kind: "solve", heading: "Letters on Both Sides",
+      note: "Subtract the smaller letter term from both sides.",
+      key: "the answers.",
+      items: [
+        q("7a - 3 > 4a + 12", "a > 5", "(12+3)/(7-4)"),
+        q("2m + 9 ≤ 5m - 6", "m ≥ 5, because 15 ≤ 3m", "(9+6)/(5-2)"),
+      ] },
+    { kind: "solve", heading: "Lake Problems and a Mistake",
+      note: "Write the inequality, solve it, and say what it means. Then fix the mistake.",
+      key: "the inequality and the answer in words.",
+      items: [
+        q("Jo has $15 and saves $5 a week. She wants at least $80 for a paddle. How many weeks w?", "w ≥ 13, so at least 13 weeks", "(80-15)/5"),
+        q("A bike costs $54 to buy, or $6 a ride to rent. After how many rides is buying cheaper?", "r > 9, so after more than 9 rides", "54/6"),
+        q("A student solved -3x + 4 > 19 and wrote x > -5. Describe and correct the error.", "x < -5. The student divided by -3 and forgot to reverse the symbol.", "15/-3"),
+      ] },
+  ],
+}),
+
+sheet({
+  slug: "chapter-3-review-homework", lesson: "maths/chapter-3-review",
+  includedWith: "maths/chapter-3-review",
+  gated: true, price: "$2", buy: true,   /* 💲 $2 on its own, free through its lesson or grade:7 (Paul, 2026-11-30) */
+  online: true,
+  title: "Chapter 3 Review: Homework",
+  dek: "Equations and inequalities mixed together: look at the middle, then solve.",
+  blurb: "Homework for the Pre-Algebra Chapter 3 Review. Four equations, four inequalities, two fundraiser problems, an equivalent-inequalities question and an answer key.",
+  contains: [
+    "Telling an equation from an inequality",
+    "A worked example with the reason for each line",
+    "Two-step, parentheses and letters on both sides",
+    "Inequalities with a flip, and without",
+    "An answer key",
+  ],
+  eyebrow: "Pre-Algebra &middot; Chapter 3 Review",
+  signoff: "Look at the middle sign first, then use the order you know.",
+  howTo: {
+    steps: [
+      "Look at the middle. An equals sign means one answer. An inequality symbol means a crowd of answers.",
+      "The order is the same for both: distribute, combine like terms, letters to one side, undo adding or subtracting, undo multiplying or dividing.",
+      "For an inequality, reverse the symbol only when you multiply or divide by a negative.",
+      "Check by putting an answer back in the first problem.",
+    ],
+    example: {
+      problem: "Solve 11 - 4x < 3 and check it.",
+      work: [
+        ["Start with the inequality.", "11 - 4x < 3"],
+        ["Subtract 11 from both sides.", "-4x < -8"],
+        ["Divide both sides by -4. That is negative, so reverse the symbol.", "x > 2"],
+        ["Try 5, from the shaded side.", "11 - 4(5) = -9, and -9 < 3, so it checks"],
+      ],
+    },
+  },
+  parts: [
+    { kind: "solve", heading: "Equations",
+      note: "One answer each. Show every move.",
+      key: "the answers.",
+      items: [
+        q("4x + 9 = 41", "x = 8", "(41-9)/4"),
+        q("3(x - 5) = 24", "x = 13", "24/3+5"),
+        q("5x - 7 = 2x + 14", "x = 7", "(14+7)/(5-2)"),
+        q("2x + 6x - 3 = 29", "x = 4", "(29+3)/8"),
+      ] },
+    { kind: "solve", heading: "Inequalities",
+      note: "A crowd of answers. Ask the flip question.",
+      key: "the answers.",
+      items: [
+        q("x + 9 ≤ 4", "x ≤ -5", "4-9"),
+        q("-6x > 42", "x < -7", "42/-6"),
+        q("3x - 8 ≥ 13", "x ≥ 7", "(13+8)/3"),
+        q("9 - 2x < 1", "x > 4", "(1-9)/-2"),
+      ] },
+    { kind: "solve", heading: "Fundraiser",
+      note: "Write the equation or inequality, solve it, and say what it means.",
+      key: "the inequality and the answer in words.",
+      items: [
+        q("The class has $18 and each bake-sale batch adds $7. They need at least $95. How many batches b?", "b ≥ 11, so at least 11 batches", "(95-18)/7"),
+        q("Making a T-shirt costs $6 plus a $15 design fee for all of them, and each shirt sells for $10. Sales beat costs when 10s > 6s + 15. What is s?", "s > 3.75, so at least 4 shirts", "15/(10-6)"),
+      ] },
+    { kind: "solve", heading: "Equivalent?",
+      note: "Write yes or no, and say why.",
+      key: "yes or no, and why.",
+      items: [
+        Object.assign(q("Are 3x < -12 and x > -4 equivalent? Write yes or no.", "No. Dividing by 3 is dividing by a positive, so the symbol stays: x < -4."), { check: "no" }),
+      ] },
+  ],
+}),
+
 ];
 
 module.exports = { MATH_HOMEWORK };
